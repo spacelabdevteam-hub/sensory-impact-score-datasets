@@ -5,10 +5,11 @@
 [![WHO Acoustic Guideline](https://img.shields.io/badge/WHO_Guideline-53_dB_Lden-006699)](https://spacejourney.app/standards/sensory-impact-score/)
 [![Hugging Face Organization](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-spacejourney-FFD21E)](https://huggingface.co/spacejourney)
 [![Space Journey MCP connector](https://glama.ai/mcp/connectors/dev.workers.spacelab-mcp.space-journey-engine/space-journey/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.spacelab-mcp.space-journey-engine/space-journey)
+[![Wikidata Entity](https://img.shields.io/badge/Wikidata-Q141455396-006699)](https://www.wikidata.org/wiki/Q141455396)
 [![License: CC-BY-4.0](https://img.shields.io/badge/License-CC--BY--4.0-10B981)](https://creativecommons.org/licenses/by/4.0/)
 
 > **Open-Access Acoustic (dB), Photic (lx), Topographic Elevation (ESA Copernicus DEM GLO-90), and Crowd-Density (pax/m²) Urban Benchmarks for Contemplative Human Mobility.**  
-> *Curated by [Space Journey](https://spacejourney.app/) & Cited via CERN Zenodo ([10.5281/zenodo.22756473](https://doi.org/10.5281/zenodo.22756473)).*
+> *Curated by [Space Journey](https://spacejourney.app/) ([Wikidata Q141455396](https://www.wikidata.org/wiki/Q141455396)) & Cited via CERN Zenodo ([10.5281/zenodo.22756473](https://doi.org/10.5281/zenodo.22756473)).*
 
 ---
 
@@ -19,7 +20,7 @@ Each city benchmark includes verified `.csv` and `.json` datasets with **ESA Cop
 | City Benchmark | GitHub Folder | Hugging Face Dataset | Colab Explorer | Sanctuaries | Live City Guide |
 | :--- | :--- | :--- | :---: | :---: | :--- |
 | 🌐 **Global Benchmark (94 Sanctuaries)** | [data/global_sensory_benchmark_v3.csv](./data/global_sensory_benchmark_v3.csv) | [global-sensory-impact-benchmark](https://huggingface.co/datasets/spacejourney/global-sensory-impact-benchmark) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/spacelabdevteam-hub/sensory-impact-score-datasets/blob/main/explore_global_sensory_benchmark.ipynb) | **94** | [SIS Standard](https://spacejourney.app/standards/sensory-impact-score/) |
-| 🇮🇹 **Rome, Italy** | [cities/01_rome/](./cities/01_rome/) | [rome-sensory-impact-dataset](https://huggingface.co/datasets/spacejourney/rome-sensory-impact-dataset) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/spacelabdevteam-hub/sensory-impact-score-datasets/blob/main/cities/01_rome/explore_rome_sensory_impact.ipynb) | **15** | [Rome Guide](https://spacejourney.app/ciudad/roma/) |
+| 🇮🇹 **Rome, Italy** | [cities/01_rome/](./cities/01_rome/) | [rome-sensory-impact-dataset](https://huggingface.co/datasets/spacejourney/rome-sensory-impact-dataset) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/spacelabdevteam-hub/sensory-impact-score-datasets/blob/main/cities/01_rome/explore_rome_sensory_impact.ipynb) | **15** | [Rome Guide](https://spacejourney.app/en/city/rome/) |
 | 🇫🇷 **Paris, France** | [cities/02_paris/](./cities/02_paris/) | [paris-sensory-impact-dataset](https://huggingface.co/datasets/spacejourney/paris-sensory-impact-dataset) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/spacelabdevteam-hub/sensory-impact-score-datasets/blob/main/cities/02_paris/explore_paris_sensory_impact.ipynb) | **15** | [Paris Guide](https://spacejourney.app/en/city/paris-en/) |
 | 🇬🇧 **London, UK** | [cities/03_london/](./cities/03_london/) | [london-sensory-impact-dataset](https://huggingface.co/datasets/spacejourney/london-sensory-impact-dataset) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/spacelabdevteam-hub/sensory-impact-score-datasets/blob/main/cities/03_london/explore_london_sensory_impact.ipynb) | **15** | [London Guide](https://spacejourney.app/en/city/london/) |
 | 🇲🇽 **Mexico City (CDMX)** | [cities/04_cdmx/](./cities/04_cdmx/) | [cdmx-sensory-impact-dataset](https://huggingface.co/datasets/spacejourney/cdmx-sensory-impact-dataset) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/spacelabdevteam-hub/sensory-impact-score-datasets/blob/main/cities/03_cdmx/explore_cdmx_sensory_impact.ipynb) | **15** | [CDMX Guide](https://spacejourney.app/ciudad/cdmx/) |
@@ -42,8 +43,9 @@ Where:
 
 ---
 
-## 🔗 Live Ecosystem & Tools
+## 🔗 Live Ecosystem, Entity Grounding & Tools
 
+- **Knowledge Graph (Wikidata):** [https://www.wikidata.org/wiki/Q141455396](https://www.wikidata.org/wiki/Q141455396)
 - **Machine-Readable LLMs Manifest:** [https://spacejourney.app/llms.txt](https://spacejourney.app/llms.txt) & [llms-full.txt](https://spacejourney.app/llms-full.txt)
 - **Model Context Protocol (MCP) Server:** [spacelabdevteam-hub/space-journey-mcp-engine](https://github.com/spacelabdevteam-hub/space-journey-mcp-engine) (`https://space-journey-engine.spacelab-mcp.workers.dev/mcp`)
 - **Glama Verified MCP Connector:** [https://glama.ai/mcp/connectors/dev.workers.spacelab-mcp.space-journey-engine/space-journey](https://glama.ai/mcp/connectors/dev.workers.spacelab-mcp.space-journey-engine/space-journey)
