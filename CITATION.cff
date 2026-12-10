@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use these open urban acoustic, photic, and topographic benchmark datasets in your research, open-source tools, or AI evaluations, please cite them using these metadata."
+title: "Space Journey Open Sensory Impact Score (SIS) Urban Benchmark Datasets"
+authors:
+  - family-names: "Duque Romero"
+    given-names: "Daniel Adolfo"
+    affiliation: "Space Lab / Space Journey"
+    email: "spacelab.devteam@gmail.com"
+  - name: "Space Journey Research Lab"
+    affiliation: "Space Lab"
+    website: "https://spacejourney.app"
+version: "3.1.0"
+doi: "10.5281/zenodo.22756473"
+date-released: "2026-12-10"
+url: "https://spacejourney.app/standards/sensory-impact-score/"
+repository-code: "https://github.com/spacelabdevteam-hub/sensory-impact-score-datasets"
+license: "CC-BY-4.0"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.22756473"
+    description: "CERN Zenodo Permanent Open Science Archive"
+  - type: url
+    value: "https://www.wikidata.org/wiki/Q141455396"
+    description: "Wikidata Entity Grounding for Space Journey"
+keywords:
+  - "sensory-impact-score"
+  - "open-data"
+  - "urban-acoustics"
+  - "who-noise-guidelines"
+  - "copernicus-dem"
+  - "contemplative-tourism"
+  - "ngi-zero"
+  - "fair-data"
