@@ -1,29 +1,19 @@
-name: Sync Dataset to Hugging Face Hub
+name: Sync Dataset to Hugging Face Hub (Manual Reference)
+
+# NOTE: Disabled automatic push-on-main force-sync.
+# This repository is now a multi-city monorepo (Rome, Paris, London, CDMX, New York, Global).
+# Individual Hugging Face dataset repositories under https://huggingface.co/spacejourney
+# are published per city folder via huggingface_hub (HfApi.upload_folder) to prevent
+# cross-city overwrites. Automated data integrity is enforced by `.github/workflows/validate.yml`.
 
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 jobs:
-  sync-to-hub:
+  sync-notice:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-          lfs: true
-
-      - name: Push to Hugging Face Hub
-        env:
-          HF_TOKEN: ${{ secrets.HF_TOKEN || secrets.HUGGINGFACE_TOKEN || secrets.HUGGING_FACE_HUB_TOKEN }}
+      - name: Multi-city sync policy
         run: |
-          if [ -z "$HF_TOKEN" ]; then
-            echo "HF_TOKEN secret not set in GitHub settings. Skipping auto-sync."
-            exit 0
-          fi
-          git config --global user.email "spacelab.devteam@gmail.com"
-          git config --global user.name "Space Journey"
-          git remote add hf https://spacejourney:$HF_TOKEN@huggingface.co/datasets/spacejourney/cdmx-sensory-impact-dataset
-          git push --force hf main:main
+          echo "Multi-city monorepo active. Use per-city HfApi.upload_folder publishing."
+          echo "All 5 city datasets are validated automatically by validate.yml."
