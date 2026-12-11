@@ -20,6 +20,11 @@ task_categories:
 task_ids: []
 pretty_name: London Sensory Impact & Acoustic Heritage Dataset (SIS)
 homepage: https://spacejourney.app/en/city/london/
+configs:
+- config_name: default
+  data_files:
+  - split: train
+    path: data/london_sensory_impact_sis_v1.csv
 tags:
 - sensory-travel
 - acoustic-comfort
@@ -60,7 +65,7 @@ tags:
 
 The **London Sensory Impact Dataset (SIS v1.1)** is an independent, open-access urban benchmark recording quantitative acoustic, luminous, crowd-density, and satellite elevation telemetry across **15 verified contemplative sanctuaries, botanical ruins, canal corridors, and historic monuments** in London, United Kingdom.
 
-Aligned with the **Rome (`01_rome`)**, **Paris (`02_paris`)**, and **Mexico City (`03_cdmx`)** open benchmarks, this catalog maps London's acoustic and topographic contrasts across the Thames basin — from the `25 dB` dawn stillness of **Primrose Hill** (`55.0 m` elevation, SIS `97/100`) and the `30 dB` waterfall resonance of **Kyoto Garden** in Holland Park, to Solarpunk architectural refuges inside the financial core such as **St Dunstan in the East** (`45 dB`) and the **Barbican Conservatory** (`40 dB`, SIS `97/100`).
+Aligned with the **Rome (`01_rome`)**, **Paris (`02_paris`)**, **Mexico City (`04_cdmx`)**, and **New York City (`05_new_york`)** open benchmarks, this catalog maps London's acoustic and topographic contrasts across the Thames basin — from the `25 dB` dawn stillness of **Primrose Hill** (`55.0 m` elevation, SIS `97/100`) and the `30 dB` waterfall resonance of **Kyoto Garden** in Holland Park, to Solarpunk architectural refuges inside the financial core such as **St Dunstan in the East** (`45 dB`) and the **Barbican Conservatory** (`40 dB`, SIS `97/100`).
 
 - **Mean Sensory Impact Score (SIS):** `92.3 / 100`
 - **Mean Ambient Acoustic Level:** `43.9 dB`
@@ -156,10 +161,7 @@ Where:
 ```python
 from datasets import load_dataset
 
-dataset = load_dataset(
-    "spacejourney/london-sensory-impact-dataset",
-    data_files="data/london_sensory_impact_sis_v1.csv",
-)
+dataset = load_dataset("spacejourney/london-sensory-impact-dataset")
 df = dataset["train"].to_pandas()
 print(df[["id", "name", "sis_score", "acoustic_noise_db", "elevation_m"]].head())
 ```
@@ -198,6 +200,8 @@ python cities/03_london/validate_london_dataset.py
 * **Sensory Copilot (AI Guide):** [https://spacejourney.app/en/ai-journey-assistant/](https://spacejourney.app/en/ai-journey-assistant/)
 * **Open Science Archive (CERN Zenodo):** [https://doi.org/10.5281/zenodo.22756473](https://doi.org/10.5281/zenodo.22756473)
 * **Knowledge Graph (Wikidata):** [https://www.wikidata.org/wiki/Q141455396](https://www.wikidata.org/wiki/Q141455396)
+* **Machine-Readable AI Manifest:** [https://spacejourney.app/llms.txt](https://spacejourney.app/llms.txt)
+* **Verified Remote MCP Connector (Glama):** [Space Journey MCP on Glama](https://glama.ai/mcp/connectors/dev.workers.spacelab-mcp.space-journey-engine/space-journey)
 * **Official Website:** [https://spacejourney.app/](https://spacejourney.app/)
 
 ---

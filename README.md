@@ -1,5 +1,6 @@
 # 🌍 Space Journey — Open Sensory Impact Score (SIS) Benchmark Datasets (6 Global Cities & 94 Sanctuaries)
 
+[![Validate SIS v1.1 Datasets](https://github.com/spacelabdevteam-hub/sensory-impact-score-datasets/actions/workflows/validate.yml/badge.svg)](https://github.com/spacelabdevteam-hub/sensory-impact-score-datasets/actions/workflows/validate.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22756473.svg)](https://doi.org/10.5281/zenodo.22756473)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/spacelabdevteam-hub/sensory-impact-score-datasets/blob/main/explore_global_sensory_benchmark.ipynb)
 [![WHO Acoustic Guideline](https://img.shields.io/badge/WHO_Guideline-53_dB_Lden-006699)](https://spacejourney.app/standards/sensory-impact-score/)
@@ -15,17 +16,31 @@
 
 ## 🏛️ Active City Benchmarks (94 Curated Sanctuaries Across 6 Cities)
 
-Each city benchmark includes verified `.csv` and `.json` datasets with **ESA Copernicus DEM GLO-90 satellite elevation**, relative relief, and the biomechanical exertion index ($P_{\text{exertion}}$):
+All 5 published city benchmarks (**Rome, Paris, London, Mexico City, and New York City**) conform to the unified **SIS v1.1 29-field schema**, verified automatically on every commit via [GitHub Actions (`validate.yml`)](./.github/workflows/validate.yml) with **ESA Copernicus DEM GLO-90 satellite elevation**, relative relief, and the biomechanical exertion index ($P_{\text{exertion}}$):
 
-| City Benchmark | GitHub Folder | Hugging Face Dataset | Colab Explorer | Sanctuaries | Live City Guide |
-| :--- | :--- | :--- | :---: | :---: | :--- |
-| 🌐 **Global Benchmark (94 Sanctuaries)** | [data/global_sensory_benchmark_v3.csv](./data/global_sensory_benchmark_v3.csv) | [global-sensory-impact-benchmark](https://huggingface.co/datasets/spacejourney/global-sensory-impact-benchmark) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/spacelabdevteam-hub/sensory-impact-score-datasets/blob/main/explore_global_sensory_benchmark.ipynb) | **94** | [SIS Standard](https://spacejourney.app/standards/sensory-impact-score/) |
-| 🇮🇹 **Rome, Italy** | [cities/01_rome/](./cities/01_rome/) | [rome-sensory-impact-dataset](https://huggingface.co/datasets/spacejourney/rome-sensory-impact-dataset) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/spacelabdevteam-hub/sensory-impact-score-datasets/blob/main/cities/01_rome/explore_rome_sensory_impact.ipynb) | **15** | [Rome Guide](https://spacejourney.app/en/city/rome/) |
-| 🇫🇷 **Paris, France** | [cities/02_paris/](./cities/02_paris/) | [paris-sensory-impact-dataset](https://huggingface.co/datasets/spacejourney/paris-sensory-impact-dataset) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/spacelabdevteam-hub/sensory-impact-score-datasets/blob/main/cities/02_paris/explore_paris_sensory_impact.ipynb) | **15** | [Paris Guide](https://spacejourney.app/en/city/paris-en/) |
-| 🇬🇧 **London, UK** | [cities/03_london/](./cities/03_london/) | [london-sensory-impact-dataset](https://huggingface.co/datasets/spacejourney/london-sensory-impact-dataset) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/spacelabdevteam-hub/sensory-impact-score-datasets/blob/main/cities/03_london/explore_london_sensory_impact.ipynb) | **15** | [London Guide](https://spacejourney.app/en/city/london/) |
-| 🇲🇽 **Mexico City (CDMX)** | [cities/04_cdmx/](./cities/04_cdmx/) | [cdmx-sensory-impact-dataset](https://huggingface.co/datasets/spacejourney/cdmx-sensory-impact-dataset) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/spacelabdevteam-hub/sensory-impact-score-datasets/blob/main/cities/03_cdmx/explore_cdmx_sensory_impact.ipynb) | **15** | [CDMX Guide](https://spacejourney.app/ciudad/cdmx/) |
-| 🇺🇸 **New York City, USA** | [cities/05_new_york/](./cities/05_new_york/) | [new-york-sensory-impact-dataset](https://huggingface.co/datasets/spacejourney/new-york-sensory-impact-dataset) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/spacelabdevteam-hub/sensory-impact-score-datasets/blob/main/cities/05_new_york/explore_new_york_sensory_impact.ipynb) | **17** | [New York Guide](https://spacejourney.app/en/city/new-york-en/) |
-| 🇺🇸 **Miami, USA** | [cities/06_miami/](./cities/06_miami/) | [Space Journey HF Hub](https://huggingface.co/spacejourney) | — | **17** | [Miami Guide](https://spacejourney.app/ciudad/miami/) |
+| City Benchmark | GitHub Folder | Hugging Face Dataset | Schema | Colab Explorer | Sanctuaries | Live City Guide |
+| :--- | :--- | :--- | :---: | :---: | :---: | :--- |
+| 🌐 **Global Benchmark (94 Sanctuaries)** | [data/global_sensory_benchmark_v3.csv](./data/global_sensory_benchmark_v3.csv) | [global-sensory-impact-benchmark](https://huggingface.co/datasets/spacejourney/global-sensory-impact-benchmark) | `v3` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/spacelabdevteam-hub/sensory-impact-score-datasets/blob/main/explore_global_sensory_benchmark.ipynb) | **94** | [SIS Standard](https://spacejourney.app/standards/sensory-impact-score/) |
+| 🇮🇹 **Rome, Italy** | [cities/01_rome/](./cities/01_rome/) | [rome-sensory-impact-dataset](https://huggingface.co/datasets/spacejourney/rome-sensory-impact-dataset) | `SIS v1.1 (29 cols)` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/spacelabdevteam-hub/sensory-impact-score-datasets/blob/main/cities/01_rome/explore_rome_sensory_impact.ipynb) | **15** | [Rome Guide](https://spacejourney.app/en/city/rome/) |
+| 🇫🇷 **Paris, France** | [cities/02_paris/](./cities/02_paris/) | [paris-sensory-impact-dataset](https://huggingface.co/datasets/spacejourney/paris-sensory-impact-dataset) | `SIS v1.1 (29 cols)` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/spacelabdevteam-hub/sensory-impact-score-datasets/blob/main/cities/02_paris/explore_paris_sensory_impact.ipynb) | **15** | [Paris Guide](https://spacejourney.app/en/city/paris-en/) |
+| 🇬🇧 **London, UK** | [cities/03_london/](./cities/03_london/) | [london-sensory-impact-dataset](https://huggingface.co/datasets/spacejourney/london-sensory-impact-dataset) | `SIS v1.1 (29 cols)` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/spacelabdevteam-hub/sensory-impact-score-datasets/blob/main/cities/03_london/explore_london_sensory_impact.ipynb) | **15** | [London Guide](https://spacejourney.app/en/city/london/) |
+| 🇲🇽 **Mexico City (CDMX)** | [cities/04_cdmx/](./cities/04_cdmx/) | [cdmx-sensory-impact-dataset](https://huggingface.co/datasets/spacejourney/cdmx-sensory-impact-dataset) | `SIS v1.1 (29 cols)` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/spacelabdevteam-hub/sensory-impact-score-datasets/blob/main/cities/04_cdmx/explore_cdmx_sensory_impact.ipynb) | **15** | [CDMX Guide](https://spacejourney.app/en/city/mexico-city/) |
+| 🇺🇸 **New York City, USA** | [cities/05_new_york/](./cities/05_new_york/) | [new-york-sensory-impact-dataset](https://huggingface.co/datasets/spacejourney/new-york-sensory-impact-dataset) | `SIS v1.1 (29 cols)` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/spacelabdevteam-hub/sensory-impact-score-datasets/blob/main/cities/05_new_york/explore_new_york_sensory_impact.ipynb) | **17** | [New York Guide](https://spacejourney.app/en/city/new-york-en/) |
+| 🇺🇸 **Miami, USA** *(Scheduled Jan 2027)* | [cities/06_miami/](./cities/06_miami/) | [Space Journey HF Hub](https://huggingface.co/spacejourney) | `Staging` | — | **17** | [Miami Guide](https://spacejourney.app/ciudad/miami/) |
+
+---
+
+## 🧪 Reproducible Zero-Dependency Verification
+
+Run the complete scientific & schema test suite locally (Python 3.10+, standard library only):
+
+```bash
+python cities/01_rome/validate_rome_dataset.py
+python cities/02_paris/validate_paris_dataset.py
+python cities/03_london/validate_london_dataset.py
+python cities/04_cdmx/validate_cdmx_dataset.py
+python cities/05_new_york/validate_new_york_dataset.py
+```
 
 ---
 

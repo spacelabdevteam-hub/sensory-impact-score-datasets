@@ -1,0 +1,52 @@
+name: Validate SIS v1.1 Datasets
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  validate-all-cities:
+    name: Validate 5 City Benchmarks (SIS v1.1 · 29 Fields)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run zero-dependency city dataset validators
+        run: |
+          python cities/01_rome/validate_rome_dataset.py
+          python cities/02_paris/validate_paris_dataset.py
+          python cities/03_london/validate_london_dataset.py
+          python cities/04_cdmx/validate_cdmx_dataset.py
+          python cities/05_new_york/validate_new_york_dataset.py
+
+      - name: Verify cross-city 29-column schema parity
+        run: |
+          python - << 'EOF'
+          import csv
+          paths = [
+              "cities/01_rome/data/rome_sensory_impact_sis_v1.csv",
+              "cities/02_paris/data/paris_sensory_impact_sis_v1.csv",
+              "cities/03_london/data/london_sensory_impact_sis_v1.csv",
+              "cities/04_cdmx/data/cdmx_sensory_impact_sis_v1.csv",
+              "cities/05_new_york/data/new_york_sensory_impact_sis_v1.csv",
+          ]
+          headers = []
+          for p in paths:
+              with open(p, "r", encoding="utf-8", newline="") as f:
+                  cols = next(csv.reader(f))
+              assert len(cols) == 29, f"{p}: expected 29 columns, got {len(cols)}"
+              headers.append((p, cols))
+          ref = headers[0][1]
+          for p, cols in headers[1:]:
+              assert cols == ref, f"Schema mismatch in {p}"
+          print(f"OK: Cross-city SIS v1.1 parity verified across {len(paths)} cities (29 identical columns).")
+          EOF

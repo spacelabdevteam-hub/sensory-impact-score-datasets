@@ -20,6 +20,11 @@ task_categories:
 task_ids: []
 pretty_name: New York City Sensory Impact & Acoustic Heritage Dataset (SIS)
 homepage: https://spacejourney.app/en/city/new-york-en/
+configs:
+- config_name: default
+  data_files:
+  - split: train
+    path: data/new_york_sensory_impact_sis_v1.csv
 tags:
 - sensory-travel
 - acoustic-comfort
@@ -83,15 +88,15 @@ The dataset is published in canonical structured JSON (`data/new_york_sensory_im
 | `category` | string | Curation tier (`Free Restorative`, `Secret Sanctuary`, `Curated Premium`) | `"Free Restorative"` |
 | `city` | string | Metropolitan destination | `"New York City"` |
 | `neighborhood` | string | NYC borough or historic district | `"Central Park (Upper West/Harlem border)"` |
-| `latitude` | float | Decimal WGS84 latitude | `40.7952` |
-| `longitude` | float | Decimal WGS84 longitude | `-73.961` |
+| `latitude` | float | Decimal WGS84 latitude | `40.7972` |
+| `longitude` | float | Decimal WGS84 longitude | `-73.9554` |
 | `sis_score` | int | Continuous Sensory Impact Score (`0–100`, where `100` = peak restorative calm) | `97` |
 | `acoustic_noise_db` | int | Ambient sound pressure level in A-weighted decibels (`dB`) | `42` |
-| `golden_hour_window` | string | Optimal solar lighting & low-friction visiting window | `"09:00 - 18:00 EST/EDT"` |
+| `golden_hour_window` | string | Optimal solar lighting & low-friction visiting window | `"07:30 - 09:30 EST/EDT"` |
 | `light_level_lux` | int | Ambient luminous flux under optimal window (`Lux`) | `2100` |
 | `light_atmosphere` | string | Qualitative photic signature of the space | `"Natural / Filtered"` |
 | `duration_minutes` | int | Calibrated contemplative visit duration (minutes) | `31` |
-| `ideal_season` | string | Recommended seasonal window | `"Autumn/Summer"` |
+| `ideal_season` | string | Recommended seasonal window | `"Autumn / Spring"` |
 | `energy_cost_score` | int | Discrete physical exertion rating (`1` = Minimal/Flat, `5` = High fatigue) | `2` |
 | `crowd_density_index` | float | Pedestrian congestion index (`0.00` = Solitary sanctuary, `1.00` = Acute crowding) | `0.09` |
 | `elevation_m` | float | Satellite ground elevation above sea level (`m`, ESA Copernicus DEM GLO-90) | `39.0` |
@@ -101,9 +106,9 @@ The dataset is published in canonical structured JSON (`data/new_york_sensory_im
 | `topographic_profile` | string | Walkability grade classification (`<2%`, `2–5%`, `>6%`) | `"Panoramic Hill Ascent (>6% grade)"` |
 | `dem_source` | string | Digital Elevation Model attribution | `"ESA Copernicus DEM GLO-90"` |
 | `canonical_url` | string | Verified live English sanctuary guide on Space Journey | `"https://spacejourney.app/en/experiencia/central-park-north-woods-the-hidden-forest-of-manhattan-ny/"` |
-| `canonical_url_es` | string | Verified live Spanish sanctuary guide on Space Journey | `"https://spacejourney.app/experiencia/central-park-north-woods-manhattan-ny/"` |
-| `description` | string | Qualitative architectural and contemplative narrative | `"Forget the Central Park of the movies where everyone skates or rides in carriages..."` |
-| `golden_spot_tips` | string | Micro-location vantage point for optimal sensory stillness | `"Below the second waterfall of The Loch. There is a large flat rock in front of the main waterfall..."` |
+| `canonical_url_es` | string | Verified live Spanish sanctuary guide on Space Journey | `"https://spacejourney.app/experiencia/central-park-north-woods-bosque-oculto-manhattan/"` |
+| `description` | string | Qualitative architectural and contemplative narrative | `"Just north of the 100th Street transverse, Manhattan's grid dissolves into glacial schist..."` |
+| `golden_spot_tips` | string | Micro-location vantage point for optimal sensory stillness | `"Pause on the Huddlestone Arch stone bridge overlooking the Loch cascade..."` |
 
 ---
 
@@ -158,10 +163,7 @@ Where:
 ```python
 from datasets import load_dataset
 
-dataset = load_dataset(
-    "spacejourney/new-york-sensory-impact-dataset",
-    data_files="data/new_york_sensory_impact_sis_v1.csv",
-)
+dataset = load_dataset("spacejourney/new-york-sensory-impact-dataset")
 df = dataset["train"].to_pandas()
 print(df[["id", "name", "sis_score", "acoustic_noise_db", "elevation_m"]].head())
 ```
@@ -200,6 +202,8 @@ python cities/05_new_york/validate_new_york_dataset.py
 * **Sensory Copilot (AI Guide):** [https://spacejourney.app/en/ai-journey-assistant/](https://spacejourney.app/en/ai-journey-assistant/)
 * **Open Science Archive (CERN Zenodo):** [https://doi.org/10.5281/zenodo.22756473](https://doi.org/10.5281/zenodo.22756473)
 * **Knowledge Graph (Wikidata):** [https://www.wikidata.org/wiki/Q141455396](https://www.wikidata.org/wiki/Q141455396)
+* **Machine-Readable AI Manifest:** [https://spacejourney.app/llms.txt](https://spacejourney.app/llms.txt)
+* **Verified Remote MCP Connector (Glama):** [Space Journey MCP on Glama](https://glama.ai/mcp/connectors/dev.workers.spacelab-mcp.space-journey-engine/space-journey)
 * **Official Website:** [https://spacejourney.app/](https://spacejourney.app/)
 
 ---
