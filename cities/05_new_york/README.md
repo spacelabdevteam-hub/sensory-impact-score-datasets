@@ -201,7 +201,6 @@ python cities/05_new_york/validate_new_york_dataset.py
 * **Sensory Earth (3D Audio & Atmosphere Globe):** [https://spacejourney.app/earth/](https://spacejourney.app/earth/)
 * **Sensory Copilot (AI Guide):** [https://spacejourney.app/en/ai-journey-assistant/](https://spacejourney.app/en/ai-journey-assistant/)
 * **Open Science Archive (CERN Zenodo):** [https://doi.org/10.5281/zenodo.22756473](https://doi.org/10.5281/zenodo.22756473)
-* **Knowledge Graph (Wikidata):** [https://www.wikidata.org/wiki/Q141455396](https://www.wikidata.org/wiki/Q141455396)
 * **Machine-Readable AI Manifest:** [https://spacejourney.app/llms.txt](https://spacejourney.app/llms.txt)
 * **Verified Remote MCP Connector (Glama):** [Space Journey MCP on Glama](https://glama.ai/mcp/connectors/dev.workers.spacelab-mcp.space-journey-engine/space-journey)
 * **Official Website:** [https://spacejourney.app/](https://spacejourney.app/)

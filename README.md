@@ -6,11 +6,10 @@
 [![WHO Acoustic Guideline](https://img.shields.io/badge/WHO_Guideline-53_dB_Lden-006699)](https://spacejourney.app/standards/sensory-impact-score/)
 [![Hugging Face Organization](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-spacejourney-FFD21E)](https://huggingface.co/spacejourney)
 [![Space Journey MCP connector](https://glama.ai/mcp/connectors/dev.workers.spacelab-mcp.space-journey-engine/space-journey/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.spacelab-mcp.space-journey-engine/space-journey)
-[![Wikidata Entity](https://img.shields.io/badge/Wikidata-Q141455396-006699)](https://www.wikidata.org/wiki/Q141455396)
 [![License: CC-BY-4.0](https://img.shields.io/badge/License-CC--BY--4.0-10B981)](https://creativecommons.org/licenses/by/4.0/)
 
 > **Open-Access Acoustic (dB), Photic (lx), Topographic Elevation (ESA Copernicus DEM GLO-90), and Crowd-Density (pax/m²) Urban Benchmarks for Contemplative Human Mobility.**  
-> *Curated by [Space Journey](https://spacejourney.app/) ([Wikidata Q141455396](https://www.wikidata.org/wiki/Q141455396)) & Cited via CERN Zenodo ([10.5281/zenodo.22756473](https://doi.org/10.5281/zenodo.22756473)).*
+> *Curated by [Space Journey](https://spacejourney.app/) & Cited via CERN Zenodo ([10.5281/zenodo.22756473](https://doi.org/10.5281/zenodo.22756473)).*
 
 ---
 
@@ -60,7 +59,6 @@ Where:
 
 ## 🔗 Live Ecosystem, Entity Grounding & Tools
 
-- **Knowledge Graph (Wikidata):** [https://www.wikidata.org/wiki/Q141455396](https://www.wikidata.org/wiki/Q141455396)
 - **Machine-Readable LLMs Manifest:** [https://spacejourney.app/llms.txt](https://spacejourney.app/llms.txt) & [llms-full.txt](https://spacejourney.app/llms-full.txt)
 - **Model Context Protocol (MCP) Server:** [spacelabdevteam-hub/space-journey-mcp-engine](https://github.com/spacelabdevteam-hub/space-journey-mcp-engine) (`https://space-journey-engine.spacelab-mcp.workers.dev/mcp`)
 - **Glama Verified MCP Connector:** [https://glama.ai/mcp/connectors/dev.workers.spacelab-mcp.space-journey-engine/space-journey](https://glama.ai/mcp/connectors/dev.workers.spacelab-mcp.space-journey-engine/space-journey)
