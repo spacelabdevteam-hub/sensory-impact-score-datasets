@@ -41,7 +41,7 @@ tags:
 - urban-planning
 ---
 
-# 🌿 New York City Sensory Impact & Acoustic Heritage Dataset (SIS v1.1)
+# 🌿 New York City Sensory Impact & Acoustic Heritage Dataset (SIS v2.0)
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/spacelabdevteam-hub/sensory-impact-score-datasets/blob/main/cities/05_new_york/explore_new_york_sensory_impact.ipynb)
 [![Hugging Face Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-new--york--sensory--impact--dataset-FFD21E)](https://huggingface.co/datasets/spacejourney/new-york-sensory-impact-dataset)
@@ -63,7 +63,7 @@ tags:
 
 ## 📌 Dataset Summary
 
-The **New York City Sensory Impact Dataset (SIS v1.1)** is an independent, open-access urban benchmark recording quantitative acoustic, luminous, crowd-density, and satellite elevation telemetry across **17 verified contemplative sanctuaries, pocket waterfall parks, indoor botanical atriums, cloisters, and skyline vantage points** in New York City, United States.
+The **New York City Sensory Impact Dataset (SIS v2.0)** is an independent, open-access urban benchmark recording quantitative acoustic, luminous, crowd-density, and satellite elevation telemetry across **17 verified contemplative sanctuaries, pocket waterfall parks, indoor botanical atriums, cloisters, and skyline vantage points** in New York City, United States.
 
 Aligned with the **Rome (`01_rome`)**, **Paris (`02_paris`)**, **London (`03_london`)**, and **Mexico City (`04_cdmx`)** open benchmarks, this catalog maps Manhattan and Brooklyn's vertical acoustic contrasts — from the `30 dB` medieval stone stillness of **The Met Cloisters** (`48.0 m` elevation) and **The Morgan Library** (`58.0 m`), to biophilic Midtown refuges such as the **Ford Foundation Atrium** (`35 dB`) and **Greenacre Park** (`45 dB`), and woodland sanctuaries like **Central Park's North Woods** (`42 dB`, SIS `97/100`) and **The Ramble** (`40 dB`).
 
@@ -214,7 +214,7 @@ If you use the New York City SIS dataset or methodology in academic research, op
 ```bibtex
 @dataset{duque_romero_2026_zenodo_22756473,
   author       = {Duque Romero, Daniel Adolfo and {Space Journey Studio}},
-  title        = {New York City Sensory Impact & Acoustic Heritage Dataset (SIS v1.1)},
+  title        = {New York City Sensory Impact & Acoustic Heritage Dataset (SIS v2.0)},
   year         = {2026},
   month        = dec,
   publisher    = {Zenodo},
@@ -229,9 +229,50 @@ Or cite the Hugging Face Hub repository:
 ```bibtex
 @misc{spacejourney_new_york_hf_2026,
   author       = {Duque Romero, Daniel Adolfo},
-  title        = {New York City Sensory Impact & Acoustic Heritage Dataset (SIS v1.1)},
+  title        = {New York City Sensory Impact & Acoustic Heritage Dataset (SIS v2.0)},
   year         = {2026},
   publisher    = {Hugging Face},
   howpublished = {\url{https://huggingface.co/datasets/spacejourney/new-york-sensory-impact-dataset}}
 }
 ```
+
+---
+
+## 🌐 Open-Data Ecosystem, GitHub Canonical Source & Cross-Dataset Joins (SIS v2.0)
+
+This dataset is part of the **Space Journey Open Acoustic Telemetry & Contemplative AI Suite** (12 open assets curated under **CC-BY-4.0**).
+
+- **Official Hugging Face Collection (12 Assets):** [Open Acoustic Telemetry & Contemplative AI Standards](https://huggingface.co/collections/spacejourney/open-acoustic-telemetry-and-contemplative-ai-standards-6af1e2d1b0f697cba8c107c4)
+- **GitHub Canonical Monorepo (CI Validated):** [spacelabdevteam-hub/sensory-impact-score-datasets](https://github.com/spacelabdevteam-hub/sensory-impact-score-datasets)
+- **Live MCP Server Repository:** [spacelabdevteam-hub/space-journey-mcp-engine](https://github.com/spacelabdevteam-hub/space-journey-mcp-engine) (`https://space-journey-engine.spacelab-mcp.workers.dev/mcp`)
+- **Interactive 3D Portal:** [Sensory Earth 3D (United States)](https://spacejourney.app/earth/?country=US)
+- **Interactive Spaces:** [Sensory Impact Explorer (77 Sanctuaries)](https://huggingface.co/spaces/spacejourney/sensory-impact-explorer) · [Sensory Earth Gradio 5 MCP](https://huggingface.co/spaces/spacejourney/sensory-earth-mcp)
+- **Companion Datasets:** [Global SIS Benchmark (94 Sanctuaries, 6 Cities)](https://huggingface.co/datasets/spacejourney/global-sensory-impact-benchmark) · [Sensory Earth Local Artists (218 Territories)](https://huggingface.co/datasets/spacejourney/sensory-earth-local-artists) · [Sensory Earth World Radios](https://huggingface.co/datasets/spacejourney/sensory-earth-radios) · [Public Contemplative Itineraries](https://huggingface.co/datasets/spacejourney/sensory-public-itineraries) · [Cultural Grounding Benchmark (380 Qs)](https://huggingface.co/datasets/spacejourney/cultural-grounding-benchmark)
+
+### ⚡ Cross-Dataset DuckDB SQL Join (Acoustic Sanctuaries × Cultural Soundscape)
+
+```sql
+-- Join New York acoustic sanctuaries with local artists from United States (US)
+SELECT s.haven_id, s.name, s.name_pt, s.sis_score, s.acoustic_noise_db, a.artist_name, a.genre_family, s.sensory_earth_url
+FROM 'hf://datasets/spacejourney/new-york-sensory-impact-dataset/data/new_york_sensory_impact_sis_v1.csv' AS s
+JOIN 'hf://datasets/spacejourney/sensory-earth-local-artists/data/local_artists.jsonl' AS a
+  ON s.country_iso = a.country_iso
+WHERE s.sis_score >= 88
+ORDER BY s.sis_score DESC
+LIMIT 15;
+```
+
+### 🤖 Connect Any AI Agent via MCP in 30 Seconds
+
+```json
+{
+  "mcpServers": {
+    "space-journey": {
+      "url": "https://space-journey-engine.spacelab-mcp.workers.dev/mcp"
+    }
+  }
+}
+```
+
+Example live tool call from this dataset's `mcp_tool_hint` column:
+`discover_secret_haven(city="new-york", area_or_landmark="Central Park")`

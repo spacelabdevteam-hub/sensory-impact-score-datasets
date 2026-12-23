@@ -28,7 +28,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/roma-green-garden-the-urban-resilience-laboratory/",
     "canonical_url_es": "https://spacejourney.app/experiencia/huerto-roma-verde-el-refugio-comunitario-de-cdmx/",
     "description": "In the heart of Roma Sur, the Huerto Roma Verde stands as a lung of hope and a digital refuge. Here, the unforgiving asphalt gives way to living permaculture and urban resilience. It is a tangible portal to a future where community, land and technology coexist in perfect balance. A sanctuary to disconnect from hyperconnection and reconnect with the natural rhythm of life.",
-    "golden_spot_tips": "The melipona bee sanctuary at midday is the perfect photo setting. Position yourself to capture the golden overhead light that bathes the honeycombs, creating a magical contrast with the dense living vegetation. It is the ideal point to immortalize the essence of life making its way through the city."
+    "golden_spot_tips": "The melipona bee sanctuary at midday is the perfect photo setting. Position yourself to capture the golden overhead light that bathes the honeycombs, creating a magical contrast with the dense living vegetation. It is the ideal point to immortalize the essence of life making its way through the city.",
+    "name_pt": "Jardim Verde Roma | O laboratório de resiliência urbana",
+    "country_iso": "MX",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=MX",
+    "mcp_tool_hint": "discover_secret_haven(city=\"mexico-city\", area_or_landmark=\"Rome South\")"
   },
   {
     "id": "L-02",
@@ -59,7 +63,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/audiorama-chapultepec-the-refuge-of-silence-in-cdmx/",
     "canonical_url_es": "https://spacejourney.app/experiencia/audiorama-chapultepec-el-refugio-del-silencio/",
     "description": "At the base of Cerro del Chapulín there is a portal to absolute peace. The Audiorama is not just a garden; It is a space designed for sound introspection where time stops while music surrounds the murmur of centuries-old ahuehuetes.",
-    "golden_spot_tips": "The 'Golden Spot' is activated by occupying the blue chair with your back to the volcanic grotto. This rock formation acts as a natural acoustic reflector, creating an area of silence where you will only perceive the music and sounds of the forest."
+    "golden_spot_tips": "The 'Golden Spot' is activated by occupying the blue chair with your back to the volcanic grotto. This rock formation acts as a natural acoustic reflector, creating an area of silence where you will only perceive the music and sounds of the forest.",
+    "name_pt": "Audiorama Chapultepec | O refúgio do silêncio no CDMX",
+    "country_iso": "MX",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=MX",
+    "mcp_tool_hint": "discover_secret_haven(city=\"mexico-city\", area_or_landmark=\"Chapultepec Forest\")"
   },
   {
     "id": "L-03",
@@ -90,7 +98,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/morisco-kiosk-the-geometric-jewel-of-santa-maria/",
     "canonical_url_es": "https://spacejourney.app/experiencia/kiosko-morisco-la-joya-de-santa-maria-la-ribera/",
     "description": "The Kiosko Morisco is more than a monument; He is a time traveler who has crossed oceans to become the heart of Santa María la Ribera. Designed in 1884 by engineer José Ramón Ibarrola, this neo-Mudejar cast iron structure represented Mexico at the Universal Exhibitions in New Orleans, Paris and San Luis Missouri. Its intricate geometry, inspired by the Alhambra in Granada, positions it as a unique piece of 19th century industrial 'plastic integration', uniting Islamic art with the technological avant-garde of the Pittsburgh foundry.",
-    "golden_spot_tips": "The 'Golden Spot' is located in the central axis of the structure. When looking up, the neo-Mudejar geometry of the dome acts as a natural kaleidoscope. Pro Tip: Use a wide-angle lens between 11:00 AM and 1:00 PM; The overhead sun passes through the side windows, casting fascinating geometric shadows on the iron floor."
+    "golden_spot_tips": "The 'Golden Spot' is located in the central axis of the structure. When looking up, the neo-Mudejar geometry of the dome acts as a natural kaleidoscope. Pro Tip: Use a wide-angle lens between 11:00 AM and 1:00 PM; The overhead sun passes through the side windows, casting fascinating geometric shadows on the iron floor.",
+    "name_pt": "Quiosque Morisco | A joia geométrica de Santa María",
+    "country_iso": "MX",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=MX",
+    "mcp_tool_hint": "discover_secret_haven(city=\"mexico-city\", area_or_landmark=\"Santa María la Ribera\")"
   },
   {
     "id": "L-04",
@@ -121,7 +133,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/mexico-park-the-elliptical-oasis-of-the-countess/",
     "canonical_url_es": "https://spacejourney.app/experiencia/parque-mexico-el-corazon-art-deco-de-la-condesa/",
     "description": "In the heart of La Condesa, Parque México (officially Parque General San Martín) stands as the pinnacle of Art Deco urbanism in Latin America. Inaugurated in 1927 as the axis of the Hipódromo neighborhood, its characteristic elliptical layout preserves the memory of the old Jockey Club horse racing track. It is a 9-hectare oasis where the elegance of geometric lines merges with dense and mature vegetation, creating a refuge of high aesthetic quality that encourages organic social connection and sensory well-being.",
-    "golden_spot_tips": "Exact center of the Lindbergh Forum, in front of the Fuente de los Cántaros. Align the 5 monumental pillars for a perfect composition. Pro Tip: Come at 5:30 PM. Grazing light behind the pillars creates dramatic Art Deco silhouettes and highlights the nationalist reliefs of the forum."
+    "golden_spot_tips": "Exact center of the Lindbergh Forum, in front of the Fuente de los Cántaros. Align the 5 monumental pillars for a perfect composition. Pro Tip: Come at 5:30 PM. Grazing light behind the pillars creates dramatic Art Deco silhouettes and highlights the nationalist reliefs of the forum.",
+    "name_pt": "Parque México | O oásis elíptico da Condessa",
+    "country_iso": "MX",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=MX",
+    "mcp_tool_hint": "discover_secret_haven(city=\"mexico-city\", area_or_landmark=\"Condesa Racecourse\")"
   },
   {
     "id": "L-05",
@@ -152,7 +168,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/the-islands-of-cu-the-campus-that-is-heritage/",
     "canonical_url_es": "https://spacejourney.app/experiencia/las-islas-de-cu-paisaje-volcanico-y-patrimonio-moderno/",
     "description": "Welcome to 'The Islands', the beating heart of the University City (CU), declared World Heritage Site by UNESCO in 2007. This space is not just an esplanade; It is the epicenter of Mexican modernism where the architecture of Mario Pani and Enrique del Moral merges with the volcanic landscape of Pedregal. Here, 'plastic integration' reaches its maximum expression, turning academic buildings into monumental canvases that narrate the history, mestizaje and the future of knowledge in Mexico.",
-    "golden_spot_tips": "The Golden Spot is activated at dusk in front of the north façade of the Central Library. Pro Tip: If you position yourself correctly, you can capture the Library, the Rectory and the Olympic Stadium in a single panoramic sweep. The raking light saturates the colors of the natural stone in O'Gorman's mural, making it shine."
+    "golden_spot_tips": "The Golden Spot is activated at dusk in front of the north façade of the Central Library. Pro Tip: If you position yourself correctly, you can capture the Library, the Rectory and the Olympic Stadium in a single panoramic sweep. The raking light saturates the colors of the natural stone in O'Gorman's mural, making it shine.",
+    "name_pt": "As Ilhas da CU | O campus que é patrimônio",
+    "country_iso": "MX",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=MX",
+    "mcp_tool_hint": "discover_secret_haven(city=\"mexico-city\", area_or_landmark=\"University City (Coyoacán)\")"
   },
   {
     "id": "S-01",
@@ -183,7 +203,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/plaza-de-santo-domingo-the-portals-of-memory/",
     "canonical_url_es": "https://spacejourney.app/experiencia/plaza-santo-domingo-portales-memoria/",
     "description": "The Plaza de Santo Domingo is the analog operating system of Mexico City. While the rest of the world goes digital, ink and paper are still the currency here. For Space Journey, this node represents the resilience of memory: a place where the \"obsolete\" becomes ritual. It's a Solarpunk lesson in how ancient technologies can coexist in harmony with the modern flow, providing a tactile connection that software can't replicate.",
-    "golden_spot_tips": "The Echo of the Ink. Be in the center of the south portal at 11:30 AM. If you close your eyes, the sound of typewriters blends with the bustle of traffic, creating historic \"white noise.\" Capture the exact moment where the light bounces off the arches."
+    "golden_spot_tips": "The Echo of the Ink. Be in the center of the south portal at 11:30 AM. If you close your eyes, the sound of typewriters blends with the bustle of traffic, creating historic \"white noise.\" Capture the exact moment where the light bounces off the arches.",
+    "name_pt": "Plaza de Santo Domingo: Os portais da memória",
+    "country_iso": "MX",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=MX",
+    "mcp_tool_hint": "discover_secret_haven(city=\"mexico-city\", area_or_landmark=\"Historic Center\")"
   },
   {
     "id": "S-02",
@@ -214,7 +238,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/plaza-de-san-jacinto-san-angel-the-artists-garden/",
     "canonical_url_es": "https://spacejourney.app/experiencia/plaza-san-jacinto-jardin-artistas/",
     "description": "The Plaza de San Jacinto is the living canvas of Mexico City. While the urban rhythm accelerates, here time stops in each brush stroke. For Space Journey, this node represents creative effervescence: a place where artistic expression becomes the primary language. It is a Solarpunk lesson in how art can revitalize historic spaces, creating a symbiosis between the architecture of the past and the vision of the future.",
-    "golden_spot_tips": "The Light of the Artist. Be in front of the central fountain at 2:00 PM. It is the moment where the overhead light highlights the textures of the paintings and creates dramatic shadows in the surrounding portals. If you look closely, the movement of the people and artists seems like choreography captured on a timeless canvas. It is the ideal point for a deep sensory immersion."
+    "golden_spot_tips": "The Light of the Artist. Be in front of the central fountain at 2:00 PM. It is the moment where the overhead light highlights the textures of the paintings and creates dramatic shadows in the surrounding portals. If you look closely, the movement of the people and artists seems like choreography captured on a timeless canvas. It is the ideal point for a deep sensory immersion.",
+    "name_pt": "Plaza de San Jacinto (San Ángel): O jardim dos artistas",
+    "country_iso": "MX",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=MX",
+    "mcp_tool_hint": "discover_secret_haven(city=\"mexico-city\", area_or_landmark=\"Saint Angel\")"
   },
   {
     "id": "S-03",
@@ -245,7 +273,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/ex-convent-of-the-desert-of-the-lions-the-whisper-of-the-forest/",
     "canonical_url_es": "https://spacejourney.app/experiencia/ex-convento-desierto-leones-susurro-bosque/",
     "description": "The Desert of the Lions is not a place of sand, but a refuge of life and contemplation. For Space Journey, this node is the manifesto of the \"Architecture of Peace\": a space where volcanic stone and forest merge to silence the noise of the outside world. It's a Solarpunk lesson in the resilience of heritage and the importance of protecting the green lungs that sustain urban life, reminding us that true luxury is silence and fresh air.",
-    "golden_spot_tips": "The Whisper of the Chapel. Head to the Chapel of Secrets at 12:00 PM. If the forest fog enters through the windows, the visual effect is mystical. It is the perfect time to test the acoustics and feel the vibration of historical silence."
+    "golden_spot_tips": "The Whisper of the Chapel. Head to the Chapel of Secrets at 12:00 PM. If the forest fog enters through the windows, the visual effect is mystical. It is the perfect time to test the acoustics and feel the vibration of historical silence.",
+    "name_pt": "Ex-Convento do Deserto dos Leões: O sussurro da floresta",
+    "country_iso": "MX",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=MX",
+    "mcp_tool_hint": "discover_secret_haven(city=\"mexico-city\", area_or_landmark=\"Cuajimalpa (National Park)\")"
   },
   {
     "id": "S-04",
@@ -276,7 +308,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/vasconcelos-library-the-crystal-ark-in-cdmx/",
     "canonical_url_es": "https://spacejourney.app/experiencia/biblioteca-vasconcelos-arca-cristal/",
     "description": "The Vasconcelos Library is the intellectual operating system of Mexico City. It represents the vision of a future where technology and nature not only coexist, but enhance each other. For Space Journey, this node is an \"Ark of Knowledge\" protected by a green belt, a refuge where the three-dimensional silence of its floating shelves invites introspection in the midst of urban chaos.",
-    "golden_spot_tips": "The Floating Vertex. Go up to the seventh level of the north wing at 4:30 PM. Sunlight filters through the side windows, illuminating the steel edges and creating an effect of infinite depth. It is the perfect angle to capture the essence of the library \"Matrix\" in its full splendor."
+    "golden_spot_tips": "The Floating Vertex. Go up to the seventh level of the north wing at 4:30 PM. Sunlight filters through the side windows, illuminating the steel edges and creating an effect of infinite depth. It is the perfect angle to capture the essence of the library \"Matrix\" in its full splendor.",
+    "name_pt": "Biblioteca Vasconcelos: A arca de cristal no CDMX",
+    "country_iso": "MX",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=MX",
+    "mcp_tool_hint": "discover_secret_haven(city=\"mexico-city\", area_or_landmark=\"Buenavista\")"
   },
   {
     "id": "S-05",
@@ -307,7 +343,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/coyoacan-alleys-of-frida/",
     "canonical_url_es": "https://spacejourney.app/experiencia/coyoacan-callejones-frida-mistica/",
     "description": "Coyoacán is the \"Place of the Coyotes\" and the epicenter of cultural resistance. For Space Journey, this node represents the resilience of identity: a labyrinth of indigo and ocher walls that have survived centuries of change. It's a Solarpunk lesson in how human scale, pedestrianism, and respect for the past can create oases of peace and creativity in the middle of the megacity.",
-    "golden_spot_tips": "The Mirror of La Conchita. Be in the center of the Plaza de la Conchita at 6:15 PM. Golden light bounces off the church's baroque façade and casts long shadows on the magnolia trees. It is the exact point where the mystique of Coyoacán becomes tangible and the noise of the city disappears completely."
+    "golden_spot_tips": "The Mirror of La Conchita. Be in the center of the Plaza de la Conchita at 6:15 PM. Golden light bounces off the church's baroque façade and casts long shadows on the magnolia trees. It is the exact point where the mystique of Coyoacán becomes tangible and the noise of the city disappears completely.",
+    "name_pt": "Coyoacán: Becos de Frida",
+    "country_iso": "MX",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=MX",
+    "mcp_tool_hint": "discover_secret_haven(city=\"mexico-city\", area_or_landmark=\"Coyoacan\")"
   },
   {
     "id": "P-01",
@@ -338,7 +378,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/teotihuacan-sunrise-balloon-flight-with-a-view-of-the-pyramids/",
     "canonical_url_es": "https://spacejourney.app/experiencia/teotihuacan-vuelo-globo-amanecer-piramides/",
     "description": "Teotihuacán is not just an archaeological zone; It is a reminder that humanity can build on a divine scale. For Space Journey, this flight represents the \"Elevation of Consciousness\": seeing the earth from the air to understand our small but significant part in the universal design. It is an experience of meditative luxury that uses thermodynamics to elevate us above a landscape where agave, cactus and volcanic stone tell the story of a civilization that understood the sun as the source of all life.",
-    "golden_spot_tips": "The Zenith of the Sun. Ask the pilot to position the balloon just above the Pyramid of the Sun at the exact moment when the sun breaks the horizon. The shadow of the pyramid is projected over the Causeway of the Dead with a mathematical precision that will leave you breathless. It is the moment of highest energetic vibration of the journey."
+    "golden_spot_tips": "The Zenith of the Sun. Ask the pilot to position the balloon just above the Pyramid of the Sun at the exact moment when the sun breaks the horizon. The shadow of the pyramid is projected over the Causeway of the Dead with a mathematical precision that will leave you breathless. It is the moment of highest energetic vibration of the journey.",
+    "name_pt": "Teotihuacán: voo de balão ao nascer do sol com vista para as pirâmides",
+    "country_iso": "MX",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=MX",
+    "mcp_tool_hint": "discover_secret_haven(city=\"mexico-city\", area_or_landmark=\"Teotihuacan Valley\")"
   },
   {
     "id": "P-02",
@@ -369,7 +413,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/xochimilco-private-channel-protocol-and-mystique-of-the-chinampas/",
     "canonical_url_es": "https://spacejourney.app/experiencia/xochimilco-protocolo-canales-privado-mistica-chinampas/",
     "description": "Xochimilco is the pulsating heart of Mexico's ecological resistance. This experience is not a tourist tour, it is a \"Reconnection Protocol\". For Space Journey, sailing these channels in silence at dawn is understanding the perfect symbiosis between man and water. Here, technology is not cables, but roots: those of the ahuejotes that support the floating islands. It is a sacred node where time stops to allow us to hear the whisper of a civilization that never left, only transformed.",
-    "golden_spot_tips": "The Water Mirror. In the main channel of the reserve, ask the paddler to stop completely when the sun is 10 degrees above the horizon. The absence of an engine and the stagnant water create a perfect mirror where the sky merges with the canal. It is the point of maximum stillness and the ideal place to observe the flight of white herons."
+    "golden_spot_tips": "The Water Mirror. In the main channel of the reserve, ask the paddler to stop completely when the sun is 10 degrees above the horizon. The absence of an engine and the stagnant water create a perfect mirror where the sky merges with the canal. It is the point of maximum stillness and the ideal place to observe the flight of white herons.",
+    "name_pt": "Xochimilco: Protocolo de canal privado e mística das chinampas",
+    "country_iso": "MX",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=MX",
+    "mcp_tool_hint": "discover_secret_haven(city=\"mexico-city\", area_or_landmark=\"Xochimilco (Cuemanco Reserve)\")"
   },
   {
     "id": "P-03",
@@ -400,7 +448,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/national-museum-of-anthropology-the-oracle-of-pre-hispanic-time/",
     "canonical_url_es": "https://spacejourney.app/experiencia/museo-nacional-antropologia-mexico/",
     "description": "The National Museum of Anthropology is the epicenter of Mexico's collective memory. For Space Journey, this place represents the \"Utopia of Design\": how contemporary architecture can serve as a bridge to house the spirit of solar civilizations. Under the shadow of its monumental concrete umbrella, the visitor stops being a tourist and becomes an observer of the cosmos. It is a node where the Solarpunk aesthetic manifests itself in the integration of natural light, water and stone, reminding us that the future is written in the roots of the past.",
-    "golden_spot_tips": "The Axis of the World. Stand exactly under the edge of the \"El Paraguas\" waterfall in the central courtyard at 10:00 AM. The white sound of the water and the monumental scale of the structure create a capsule of mental silence before entering the Sala Mexica. It is the perfect place to capture the architectural symmetry that defines the museum."
+    "golden_spot_tips": "The Axis of the World. Stand exactly under the edge of the \"El Paraguas\" waterfall in the central courtyard at 10:00 AM. The white sound of the water and the monumental scale of the structure create a capsule of mental silence before entering the Sala Mexica. It is the perfect place to capture the architectural symmetry that defines the museum.",
+    "name_pt": "Museu Nacional de Antropologia: O oráculo da época pré-hispânica",
+    "country_iso": "MX",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=MX",
+    "mcp_tool_hint": "discover_secret_haven(city=\"mexico-city\", area_or_landmark=\"Chapultepec Forest\")"
   },
   {
     "id": "P-04",
@@ -431,7 +483,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/pujol-quintonil-the-olympus-of-mexican-haute-cuisine/",
     "canonical_url_es": "https://spacejourney.app/experiencia/pujol-quintonil-alta-cocina-mexicana/",
     "description": "Pujol and Quintonil are not just restaurants; They are identity manifestos. In the Space Journey universe, these nodes represent the \"Alchemy of Earth\". They represent how design, technique and respect for local ingredients (creole corn, quelites, insects) can create a sensory utopia. It is the maximum expression of Solarpunk elegance: a luxury that does not devour resources, but rather exalts and preserves them. To dine here is to understand that the future of food lies in the sophistication of the essentials and the traceability of each bite.",
-    "golden_spot_tips": "La Barra de Pujol. If you manage to reserve the Taco Omakase, ask for the spot in the right corner of the bar. From there you can watch the surgical precision of the kitchen equipment and the rhythmic dance of the chefs under lighting designed to highlight the textures of the corn. It is the point of maximum technical immersion."
+    "golden_spot_tips": "La Barra de Pujol. If you manage to reserve the Taco Omakase, ask for the spot in the right corner of the bar. From there you can watch the surgical precision of the kitchen equipment and the rhythmic dance of the chefs under lighting designed to highlight the textures of the corn. It is the point of maximum technical immersion.",
+    "name_pt": "Pujol &#038; Quintonil: O Olimpo da alta gastronomia mexicana",
+    "country_iso": "MX",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=MX",
+    "mcp_tool_hint": "discover_secret_haven(city=\"mexico-city\", area_or_landmark=\"Polanco\")"
   },
   {
     "id": "P-05",
@@ -462,6 +518,10 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/templo-mayor-the-sacred-heart-of-the-mexica-empire/",
     "canonical_url_es": "https://spacejourney.app/experiencia/templo-mayor-imperio-mexica-corazon/",
     "description": "The Major Temple is the point where the earth and the sky touch. In Space Journey cosmology, this node represents \"Perpetual Rebirth\". They are not just ruins; It is a living organism that continues to beat under the asphalt. The architecture of the museum and the archaeological zone demonstrate that ancestral knowledge can coexist with the strictest modernity. It is a sacred space that teaches us about duality (life/death, sun/rain) and how that philosophy is the foundation of a civilization that seeks balance in a constantly changing world.",
-    "golden_spot_tips": "El Mirador de la Coyolxauhqui. From the elevated platform of the museum that looks towards the archaeological zone, position yourself at noon. The light falls vertically over the construction stages, revealing the depth and true scale of what was the Templo Mayor. It is the point where the overlap of the colonial city and the Mexica is best appreciated."
+    "golden_spot_tips": "El Mirador de la Coyolxauhqui. From the elevated platform of the museum that looks towards the archaeological zone, position yourself at noon. The light falls vertically over the construction stages, revealing the depth and true scale of what was the Templo Mayor. It is the point where the overlap of the colonial city and the Mexica is best appreciated.",
+    "name_pt": "Templo Mayor: O coração sagrado do Império Mexicano",
+    "country_iso": "MX",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=MX",
+    "mcp_tool_hint": "discover_secret_haven(city=\"mexico-city\", area_or_landmark=\"Historic Center\")"
   }
 ]

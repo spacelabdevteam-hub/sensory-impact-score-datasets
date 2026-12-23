@@ -28,7 +28,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/the-high-line-new-yorks-elevated-linear-garden/",
     "canonical_url_es": "https://spacejourney.app/experiencia/high-line-jardin-elevado-nyc/",
     "description": "The High Line is a laboratory of biophilic coexistence. In the Space Journey ecosystem, it represents the \"Green Reclamation\". It is the reminder that nature always finds its way, especially when human design decides to collaborate rather than dominate. To walk here is to immerse yourself in a Solarpunk narrative where the rusty steel of the 20th century supports the biodiversity of the 21st century. It is a space for pause, contemplation and reconnection with the urban horizon from a privileged height that disconnects you from the noise of the traffic below.",
-    "golden_spot_tips": "The 10th Street Viewpoint. Stop at the wooden amphitheater that overlooks 10th Avenue. It's the perfect place to capture the symmetry of the avenue flanked by industrial and modern architecture, with the Empire State Building looming in the background if the angle is right. Ideal during the \"Golden Hour\"."
+    "golden_spot_tips": "The 10th Street Viewpoint. Stop at the wooden amphitheater that overlooks 10th Avenue. It's the perfect place to capture the symmetry of the avenue flanked by industrial and modern architecture, with the Empire State Building looming in the background if the angle is right. Ideal during the \"Golden Hour\".",
+    "name_pt": "The High Line: o jardim linear elevado de Nova York",
+    "country_iso": "US",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=US",
+    "mcp_tool_hint": "discover_secret_haven(city=\"new-york\", area_or_landmark=\"Chelsea\")"
   },
   {
     "id": "L-02",
@@ -59,7 +63,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/the-vessel-urban-geometry-and-vertical-flow/",
     "canonical_url_es": "https://spacejourney.app/experiencia/vessel-hudson-yards-geometria-urbana/",
     "description": "The Vessel is an architectural fractal. In the Space Journey universe, this node represents the \"Ascending Flow\". It is not just a sculpture; It is an exercise in collective perspective. In the Solarpunk narrative, it symbolizes the ability of cities to create new dimensions of public interaction where before there was only emptiness. Raising its levels is an act of self-improvement and a constant search for new horizons, reminding us that design can elevate not only our body, but our vision of the world.",
-    "golden_spot_tips": "The Vortex from the Base. Before going up, stand exactly in the center of the base and look up. The convergence of the stairs creates an infinite kaleidoscope effect. It is the most iconic technical shot and the one that best captures the geometric essence of Thomas Heatherwick's work."
+    "golden_spot_tips": "The Vortex from the Base. Before going up, stand exactly in the center of the base and look up. The convergence of the stairs creates an infinite kaleidoscope effect. It is the most iconic technical shot and the one that best captures the geometric essence of Thomas Heatherwick's work.",
+    "name_pt": "O Navio: Geometria urbana e fluxo vertical",
+    "country_iso": "US",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=US",
+    "mcp_tool_hint": "discover_secret_haven(city=\"new-york\", area_or_landmark=\"Hudson Yards\")"
   },
   {
     "id": "L-03",
@@ -90,7 +98,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/staten-island-ferry-new-york-harbor-overlook/",
     "canonical_url_es": "https://spacejourney.app/experiencia/staten-island-ferry-mirador-libertad/",
     "description": "The Staten Island Ferry is the maritime pulse of the city. In Space Journey, this node symbolizes the \"Perspective of Freedom\". It's not just a journey; It is a necessary break where the salt wind and the immensity of the port offer you an overview of the metropolis. In the Solarpunk aesthetic, it represents the efficiency of mass public transportation integrated with aesthetic contemplation. It's where the Statue of Liberty greets you while the glass skyscrapers of Lower Manhattan seem to emerge directly from the waves.",
-    "golden_spot_tips": "Freedom Passage. Stand on the right (starboard) side of the ferry when you leave Manhattan. Just halfway there, the ship passes its closest point to the Statue of Liberty. It is the cleanest angle to photograph Lady Liberty with the Jersey City skyline in the background."
+    "golden_spot_tips": "Freedom Passage. Stand on the right (starboard) side of the ferry when you leave Manhattan. Just halfway there, the ship passes its closest point to the Statue of Liberty. It is the cleanest angle to photograph Lady Liberty with the Jersey City skyline in the background.",
+    "name_pt": "Balsa de Staten Island: mirante do porto de Nova York",
+    "country_iso": "US",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=US",
+    "mcp_tool_hint": "discover_secret_haven(city=\"new-york\", area_or_landmark=\"Lower Manhattan (Financial District)\")"
   },
   {
     "id": "L-04",
@@ -121,7 +133,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/little-island-the-park-on-the-hudson/",
     "canonical_url_es": "https://spacejourney.app/experiencia/little-island-parque-suspendido-nyc/",
     "description": "Little Island is a living sculpture. In the Space Journey ecosystem, this node symbolizes \"Botanical Regeneration\". It's not just a park on the pier; It is a statement of principles on how the cities of the future can recover their riverbanks. In the Solarpunk aesthetic, it represents the perfect balance between structural technology and untamed nature. Walking along its undulating paths is an invitation to curiosity, where each elevation reveals a new view of the Hudson and each nook hides a unique botanical species.",
-    "golden_spot_tips": "The Amph. Head to the wooden amphitheater that overlooks the Hudson River. At dusk, the sun sets directly in front of you, illuminating the concrete structure and flowers in golden tones. It is the perfect place to feel the immensity of the river while the architecture of Little Island frames your view."
+    "golden_spot_tips": "The Amph. Head to the wooden amphitheater that overlooks the Hudson River. At dusk, the sun sets directly in front of you, illuminating the concrete structure and flowers in golden tones. It is the perfect place to feel the immensity of the river while the architecture of Little Island frames your view.",
+    "name_pt": "Little Island: O Parque no Hudson",
+    "country_iso": "US",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=US",
+    "mcp_tool_hint": "discover_secret_haven(city=\"new-york\", area_or_landmark=\"Chelsea\")"
   },
   {
     "id": "L-05",
@@ -152,7 +168,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/roosevelt-island-tramway-city-flight-over-the-east-river/",
     "canonical_url_es": "https://spacejourney.app/experiencia/roosevelt-island-tramway-vuelo-urbano-east-river/",
     "description": "The Roosevelt Island Tramway is a glass capsule in motion. In Space Journey, this node symbolizes \"Silent Rise\". It's not just an airlift; It is an invitation to see the complexity of the city from the calm of the heights. In the Solarpunk aesthetic, it represents urban air mobility as a clean and efficient alternative that clears the ground for vegetation. The 4-minute drive is a reminder that sometimes, to understand the city, we must elevate our perspective and observe how the veins of concrete and steel intertwine beneath our feet.",
-    "golden_spot_tips": "The Zenith of the East River. When the cabin reaches its highest point above the river, look south. You'll have an aligned view of the United Nations building and the Empire State Building in the background. It's time to capture the depth of Manhattan in a single frame. Tip: Try to position yourself near the front windows of the cabin if you are going towards the island."
+    "golden_spot_tips": "The Zenith of the East River. When the cabin reaches its highest point above the river, look south. You'll have an aligned view of the United Nations building and the Empire State Building in the background. It's time to capture the depth of Manhattan in a single frame. Tip: Try to position yourself near the front windows of the cabin if you are going towards the island.",
+    "name_pt": "Bonde da Ilha Roosevelt: voo urbano sobre o East River",
+    "country_iso": "US",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=US",
+    "mcp_tool_hint": "discover_secret_haven(city=\"new-york\", area_or_landmark=\"Upper East Side (Manhattan)\")"
   },
   {
     "id": "L-06",
@@ -183,7 +203,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/central-park-north-woods-the-hidden-forest-of-manhattan-ny/",
     "canonical_url_es": "https://spacejourney.app/experiencia/central-park-north-woods-manhattan-ny/",
     "description": "Forget the Central Park of the movies where everyone skates or rides in carriages. The North Woods is Olmsted's original master design to simulate the wilderness of the Adirondack Mountains, right in the middle of the densest zip code in the world. It is an architectural respite where concrete surrenders to moss, waterfalls and stone bridges without mortar. It is your personal oasis; the perfect antidote to the frenetic pace of Manhattan, especially when the city is bustling with tourists.",
-    "golden_spot_tips": "Below the second waterfall of The Loch. There is a large flat rock in front of the main waterfall, in the ravine. Sit there, close your eyes for a minute. It is the only point in Manhattan where it is physically impossible to see a single building."
+    "golden_spot_tips": "Below the second waterfall of The Loch. There is a large flat rock in front of the main waterfall, in the ravine. Sit there, close your eyes for a minute. It is the only point in Manhattan where it is physically impossible to see a single building.",
+    "name_pt": "Central Park (Bosques do Norte) | A floresta escondida de Manhattan, NY",
+    "country_iso": "US",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=US",
+    "mcp_tool_hint": "discover_secret_haven(city=\"new-york\", area_or_landmark=\"Central Park (Upper West\")"
   },
   {
     "id": "S-01",
@@ -214,7 +238,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/the-elevated-acre-the-secret-garden-of-wall-street/",
     "canonical_url_es": "https://spacejourney.app/experiencia/the-elevated-acre-jardin-secreto-nyc-wall-street/",
     "description": "The Elevated Acre is a whisper amidst the roar of Wall Street. In the Space Journey ecosystem, this node symbolizes the \"Sovereign Pause\". It's not just a park; It is a reminder that even in the densest area of the world, there are cracks of peace. In the Solarpunk aesthetic, it represents the victory of the organic over the functional. Walking along its Brazilian wood paths, you feel like an urban explorer who has found a forgotten sanctuary where evening light filters between office towers to illuminate a meadow that seems to float on the river.",
-    "golden_spot_tips": "The Beacon Viewpoint. Position yourself at the edge of the wooden walkway, right next to the LED light tower. From here, you have a front view of the Brooklyn Bridge without the crowds of the lower piers. It is the exact point where the bridge's architecture aligns with the flow of the East River."
+    "golden_spot_tips": "The Beacon Viewpoint. Position yourself at the edge of the wooden walkway, right next to the LED light tower. From here, you have a front view of the Brooklyn Bridge without the crowds of the lower piers. It is the exact point where the bridge's architecture aligns with the flow of the East River.",
+    "name_pt": "O Acre Elevado | O jardim secreto de Wall Street",
+    "country_iso": "US",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=US",
+    "mcp_tool_hint": "discover_secret_haven(city=\"new-york\", area_or_landmark=\"Financial District (FiDi)\")"
   },
   {
     "id": "S-02",
@@ -245,7 +273,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/the-morgan-library-the-knowledge-bunker-in-new-york/",
     "canonical_url_es": "https://spacejourney.app/experiencia/the-morgan-library-museum-bunker-conocimiento-nyc/",
     "description": "The Morgan Library is the ultimate refuge for the truth seeker. In the Space Journey ecosystem, this node symbolizes \"Eternal Preservation\". As you walk through Renzo Piano's glass atrium and enter McKim's original library, you experience a dimensional transition. In the Solarpunk aesthetic, it represents the balance between the transparency of modern knowledge and the solidity of history. It is a place where the air smells of old paper and the golden light of the Rotunda invites you to immerse yourself in an era where beauty and intellect were the most valuable currency in New York.",
-    "golden_spot_tips": "McKim's Rotunda. Stop just below the painted dome of the Rotunda. From here you can see the entrances to the East Room (Library) and the West Room (Morgan's Study). It is the point with the greatest symbolic charge, where the acoustics allow you to perceive the dense and protective silence of the building."
+    "golden_spot_tips": "McKim's Rotunda. Stop just below the painted dome of the Rotunda. From here you can see the entrances to the East Room (Library) and the West Room (Morgan's Study). It is the point with the greatest symbolic charge, where the acoustics allow you to perceive the dense and protective silence of the building.",
+    "name_pt": "A Biblioteca Morgan | O bunker do conhecimento em Nova York",
+    "country_iso": "US",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=US",
+    "mcp_tool_hint": "discover_secret_haven(city=\"new-york\", area_or_landmark=\"Murray Hill\")"
   },
   {
     "id": "S-03",
@@ -276,7 +308,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/greenacre-park-midtowns-hidden-waterfall/",
     "canonical_url_es": "https://spacejourney.app/experiencia/greenacre-park-cascada-escondida-midtown-nyc/",
     "description": "Greenacre Park is 51st Street's best kept secret. In the Space Journey ecosystem, this node symbolizes \"Sound Resilience.\" Upon entering, the wall of water acts as a portal that instantly separates you from the stress outside. In Solarpunk aesthetics, it represents the victory of human scale over monumentality. It is a place where the false acacias (honey locust trees) filter the light in a dance of shadows on the pavement, inviting you to a pause that you didn't know you needed. It's the reminder that even in the noisiest city in the world, the sound of nature can claim its sovereignty.",
-    "golden_spot_tips": "The Crystal Wall of Water. Sit on the mobile metal tables as close as possible to the waterfall. At this point, the waterfall's \"white noise\" reaches its maximum effectiveness, eliminating any audible trace of Midtown's klaxons. It is the perfect place to experience total immersion in the park's microclimate."
+    "golden_spot_tips": "The Crystal Wall of Water. Sit on the mobile metal tables as close as possible to the waterfall. At this point, the waterfall's \"white noise\" reaches its maximum effectiveness, eliminating any audible trace of Midtown's klaxons. It is the perfect place to experience total immersion in the park's microclimate.",
+    "name_pt": "Parque Greenacre | Cachoeira escondida do centro da cidade",
+    "country_iso": "US",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=US",
+    "mcp_tool_hint": "discover_secret_haven(city=\"new-york\", area_or_landmark=\"Midtown East\")"
   },
   {
     "id": "S-04",
@@ -307,7 +343,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/brooklyn-heights-promenade-the-city-balcony/",
     "canonical_url_es": "https://spacejourney.app/experiencia/brooklyn-heights-promenade-balcon-ciudad-nyc/",
     "description": "The Brooklyn Heights Promenade is the metropolis's private terrace. In the Space Journey ecosystem, this node symbolizes \"Sovereign Perspective\". Walking along its path flanked by historic brownstones and the open expanse of the harbor, the traveler recovers human scale opposite the giants of Lower Manhattan. In Solarpunk aesthetics, it represents the triumph of public space over automotive dominance: a suspended garden using engineering to quiet industry, where twilight turns the skyline into golden relief.",
-    "golden_spot_tips": "The Brooklyn Bridge Alignment. Walk to the north end of the boardwalk, near Clark Street. From here, the Brooklyn Bridge aligns perfectly with the skyscrapers of FiDi. It is the exact point where the breeze from the port is most constant and the feeling of floating over the city is absolute."
+    "golden_spot_tips": "The Brooklyn Bridge Alignment. Walk to the north end of the boardwalk, near Clark Street. From here, the Brooklyn Bridge aligns perfectly with the skyscrapers of FiDi. It is the exact point where the breeze from the port is most constant and the feeling of floating over the city is absolute.",
+    "name_pt": "Passeio de Brooklyn Heights | A varanda da cidade",
+    "country_iso": "US",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=US",
+    "mcp_tool_hint": "discover_secret_haven(city=\"new-york\", area_or_landmark=\"Brooklyn Heights\")"
   },
   {
     "id": "S-05",
@@ -338,7 +378,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/the-ramble-the-secret-forest-of-central-park/",
     "canonical_url_es": "https://spacejourney.app/experiencia/the-ramble-central-park-bosque-secreto-nyc/",
     "description": "The Ramble is the portal to pre-industrial New York. In the Space Journey ecosystem, this node symbolizes \"Ancestral Reconnection\". As you enter its winding paths of dirt and stone, the skyline of skyscrapers disappears, replaced by a canopy of oaks and maples. In the Solarpunk aesthetic, it represents the victory of the organic over the planned: a forest that seems to have always been there, but was precisely sculpted to heal the urban spirit. It is the place where the silence is interrupted only by the song of migratory birds and the murmur of \"The Gill\", reminding us that true utopia is the balance between man and the forest.",
-    "golden_spot_tips": "The Stone Bridge of The Gill. Look for the small bridge that crosses the man-made stream known as \"The Gill\". At this point, the density of the foliage is so high that the skyscrapers are invisible. It is the place with the greatest sensory load for birdwatching and where the feeling of being in an ancient forest is absolute."
+    "golden_spot_tips": "The Stone Bridge of The Gill. Look for the small bridge that crosses the man-made stream known as \"The Gill\". At this point, the density of the foliage is so high that the skyscrapers are invisible. It is the place with the greatest sensory load for birdwatching and where the feeling of being in an ancient forest is absolute.",
+    "name_pt": "A caminhada | A floresta secreta do Central Park",
+    "country_iso": "US",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=US",
+    "mcp_tool_hint": "discover_secret_haven(city=\"new-york\", area_or_landmark=\"Central Park (Upper West Side\")"
   },
   {
     "id": "S-06",
@@ -369,7 +413,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/ford-foundation-atrium-jungle-under-glass/",
     "canonical_url_es": "https://spacejourney.app/experiencia/ford-foundation-atrium-selva-bajo-cristal-nyc/",
     "description": "The Ford Foundation Atrium is the architectural response to the chaos of Manhattan. In the Space Journey ecosystem, this node symbolizes \"Protective Architecture\". Upon entering, the change in temperature and humidity immediately transports you to a living forest. In the Solarpunk aesthetic, it represents the perfect symbiosis: a building that breathes next to its garden. It is a place of almost sacred silence where the overhead light bathes the leaves of the magnolias and ferns, reminding us that the future of urbanism is green or it will not be.",
-    "golden_spot_tips": "The Sensory Path. Head to the lower level of the atrium where the sensory section is located. Here, the sound of water and the aroma of wet earth create a unique immersive atmosphere. It is the perfect point to capture the immensity of the glass ceiling while surrounded by tropical flora."
+    "golden_spot_tips": "The Sensory Path. Head to the lower level of the atrium where the sensory section is located. Here, the sound of water and the aroma of wet earth create a unique immersive atmosphere. It is the perfect point to capture the immensity of the glass ceiling while surrounded by tropical flora.",
+    "name_pt": "Átrio da Fundação Ford | Selva sob vidro",
+    "country_iso": "US",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=US",
+    "mcp_tool_hint": "discover_secret_haven(city=\"new-york\", area_or_landmark=\"Midtown East\")"
   },
   {
     "id": "P-01",
@@ -400,7 +448,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/summit-one-vanderbilt-new-york-dive-into-the-clouds/",
     "canonical_url_es": "https://spacejourney.app/experiencia/summit-one-vanderbilt-inmersion-nubes-new-york/",
     "description": "Summit is New York's answer to the search for the sublime in the digital and ecological age. It's not just about seeing the city, but feeling its scale through Kenzo Digital's AIR installation. For Space Journey, this space symbolizes \"Invisible Architecture\": a future where our buildings do not block the sky, but rather amplify it. It is a high vibration sensory experience (SIS) designed to break the barrier between the observer and the environment, reminding us that the city is a living, pulsating organism under the sun.",
-    "golden_spot_tips": "The Mirror of the Horizon. Head to the southwest corner of the main mirror hall during the onset of sunset. The alignment with the Empire State Building creates perfect symmetry on the glass floor, allowing you to capture an image where it appears that there are two skyscrapers floating in a sea of clouds. It is the moment of maximum visual and narrative convergence."
+    "golden_spot_tips": "The Mirror of the Horizon. Head to the southwest corner of the main mirror hall during the onset of sunset. The alignment with the Empire State Building creates perfect symmetry on the glass floor, allowing you to capture an image where it appears that there are two skyscrapers floating in a sea of clouds. It is the moment of maximum visual and narrative convergence.",
+    "name_pt": "Summit One Vanderbilt Nova York | Mergulhe nas nuvens",
+    "country_iso": "US",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=US",
+    "mcp_tool_hint": "discover_secret_haven(city=\"new-york\", area_or_landmark=\"Midtown Manhattan\")"
   },
   {
     "id": "P-02",
@@ -431,7 +483,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/the-met-cloisters-new-york-medieval-mystique-on-the-hudson/",
     "canonical_url_es": "https://spacejourney.app/experiencia/the-met-cloisters-mistica-medieval-hudson-new-york/",
     "description": "The Cloisters epitomizes the resilience of beauty through the centuries. For Space Journey, this site is an example of \"Serenity Architecture\": how closed spaces (cloisters) and protected gardens can filter the chaos of the outside world. It is an immersion in botanical mystique, where each plant in medieval gardens has a medicinal or symbolic purpose, connecting us with an era where humanity lived in a rhythm dictated by natural light and silence.",
-    "golden_spot_tips": "The Cloister of Cuxa. Look for the moment when the midday sun filters through the Romanesque arches, casting geometric shadows over the central garden. It is the point of maximum stillness, where the echo of your own steps becomes a sound meditation. Ideal for capturing the essence of the architecture of solitude in the middle of the metropolis."
+    "golden_spot_tips": "The Cloister of Cuxa. Look for the moment when the midday sun filters through the Romanesque arches, casting geometric shadows over the central garden. It is the point of maximum stillness, where the echo of your own steps becomes a sound meditation. Ideal for capturing the essence of the architecture of solitude in the middle of the metropolis.",
+    "name_pt": "O Met Cloisters Nova York | Mística medieval no Hudson",
+    "country_iso": "US",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=US",
+    "mcp_tool_hint": "discover_secret_haven(city=\"new-york\", area_or_landmark=\"Washington Heights\")"
   },
   {
     "id": "P-03",
@@ -462,7 +518,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/le-pavillon-new-york-daniel-bouluds-edible-garden/",
     "canonical_url_es": "https://spacejourney.app/experiencia/le-pavillon-jardin-comestible-new-york/",
     "description": "Le Pavillon is the materialization of Solarpunk in haute cuisine. For Space Journey, this node symbolizes \"Conscious Nutrition\": the idea that even in the nerve center of modern capitalism, we can create oases of life that nourish us both physically and spiritually. It is a reminder that the luxury of the future lies not in sterile opulence, but in organic integration, pure air filtered by living plants and respect for the cycles of the earth, all within a structure of glass and steel.",
-    "golden_spot_tips": "The Olive Tree Table. Request seating beside the central indoor gardens. Evening lighting across the foliage, paired with the reflection of city lights along One Vanderbilt's glass facade, creates a floating-garden atmosphere that embodies Solarpunk hospitality in Manhattan."
+    "golden_spot_tips": "The Olive Tree Table. Request seating beside the central indoor gardens. Evening lighting across the foliage, paired with the reflection of city lights along One Vanderbilt's glass facade, creates a floating-garden atmosphere that embodies Solarpunk hospitality in Manhattan.",
+    "name_pt": "Le Pavillon Nova York | Jardim comestível de Daniel Boulud",
+    "country_iso": "US",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=US",
+    "mcp_tool_hint": "discover_secret_haven(city=\"new-york\", area_or_landmark=\"Midtown Manhattan (One Vanderbilt)\")"
   },
   {
     "id": "P-04",
@@ -493,7 +553,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/guggenheim-museum-new-york-the-spiral-of-modern-art/",
     "canonical_url_es": "https://spacejourney.app/experiencia/guggenheim-museum-espiral-arte-moderno-new-york/",
     "description": "The Guggenheim is the temple of fluidity in a city built on a rigid grid. For Space Journey, this site embodies the concept of \"Infinite Motion\": a structure that does not dictate where to stop, but rather flows with the observer. It is an immersion in organic futurism, where the building itself is the most important work of art, reminding us that the inhabited space should be an extension of our own creative freedom and our connection with overhead light.",
-    "golden_spot_tips": "The Wright Vortex. Stand in the exact center of the ground floor of the rotunda and look up at noon. The symmetry of the dome and spiral ramps create a unique visual composition that appears to capture the New York sky within the building. It is the moment of maximum resonance between organic architecture and the cosmos."
+    "golden_spot_tips": "The Wright Vortex. Stand in the exact center of the ground floor of the rotunda and look up at noon. The symmetry of the dome and spiral ramps create a unique visual composition that appears to capture the New York sky within the building. It is the moment of maximum resonance between organic architecture and the cosmos.",
+    "name_pt": "Museu Guggenheim Nova York | A espiral da arte moderna",
+    "country_iso": "US",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=US",
+    "mcp_tool_hint": "discover_secret_haven(city=\"new-york\", area_or_landmark=\"Upper East Side\")"
   },
   {
     "id": "P-05",
@@ -524,6 +588,10 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/helicopter-tour-new-york-the-skyline-oracle/",
     "canonical_url_es": "https://spacejourney.app/experiencia/helicopter-tour-oraculo-skyline-new-york/",
     "description": "The Skyline Oracle personifies the human need to rise to understand. For Space Journey, this flight is an exercise in \"Urban Detachment\": stepping away from density to appreciate the choreography of skyscrapers as a single living organism. It is an immersion in the freedom of movement, where the helicopter becomes an extension of our perception, allowing us to see how the city breathes through its parks, its bridges and its inextricable connection with the ocean.",
-    "golden_spot_tips": "The Eye of Liberty. The exact moment when the helicopter tilts over the Statue of Liberty. The alignment between the statue's crown, the torch and the Lower Manhattan skyline in the background is the definitive capture of New York's identity. Keep your camera ready for the change of perspective when the sun reflects off the glass of skyscrapers."
+    "golden_spot_tips": "The Eye of Liberty. The exact moment when the helicopter tilts over the Statue of Liberty. The alignment between the statue's crown, the torch and the Lower Manhattan skyline in the background is the definitive capture of New York's identity. Keep your camera ready for the change of perspective when the sun reflects off the glass of skyscrapers.",
+    "name_pt": "Passeio de helicóptero em Nova York | O Oráculo do Horizonte",
+    "country_iso": "US",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=US",
+    "mcp_tool_hint": "discover_secret_haven(city=\"new-york\", area_or_landmark=\"Downtown Manhattan Heliport\")"
   }
 ]

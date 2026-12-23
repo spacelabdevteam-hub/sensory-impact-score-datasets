@@ -41,7 +41,7 @@ tags:
 - urban-planning
 ---
 
-# 🌿 Mexico City (CDMX) Sensory Impact & Acoustic Heritage Dataset (SIS v1.1)
+# 🌿 Mexico City (CDMX) Sensory Impact & Acoustic Heritage Dataset (SIS v2.0)
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/spacelabdevteam-hub/sensory-impact-score-datasets/blob/main/cities/04_cdmx/explore_cdmx_sensory_impact.ipynb)
 [![Hugging Face Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-cdmx--sensory--impact--dataset-FFD21E)](https://huggingface.co/datasets/spacejourney/cdmx-sensory-impact-dataset)
@@ -63,7 +63,7 @@ tags:
 
 ## 📌 Dataset Summary
 
-The **Mexico City (CDMX) Sensory Impact Dataset (SIS v1.1)** is an independent, open-access urban benchmark recording quantitative acoustic, luminous, crowd-density, and satellite elevation telemetry across **15 verified contemplative sanctuaries, cultural landmarks, and urban nature refuges** in Mexico City (CDMX), Mexico.
+The **Mexico City (CDMX) Sensory Impact Dataset (SIS v2.0)** is an independent, open-access urban benchmark recording quantitative acoustic, luminous, crowd-density, and satellite elevation telemetry across **15 verified contemplative sanctuaries, cultural landmarks, and urban nature refuges** in Mexico City (CDMX), Mexico.
 
 Aligned with the **Rome (`01_rome`)**, **Paris (`02_paris`)**, **London (`03_london`)**, and **New York City (`05_new_york`)** open benchmarks, this catalog maps the Valley of Mexico's high-altitude acoustic and topographic refuges (`2,234 m` to `2,919 m` elevation) — from the `15–20 dB` stillness of dawn **Xochimilco** and **Audiorama Chapultepec** (SIS `97/100`) to mountain forest monasteries like the **Ex-Convento del Desierto de los Leones** (`2,919.0 m` elevation, `30 dB`) and Solarpunk resilience nodes like **Huerto Roma Verde** (SIS `97/100`).
 
@@ -208,7 +208,7 @@ python cities/04_cdmx/validate_cdmx_dataset.py
 ```bibtex
 @dataset{duque_romero_2026_zenodo_22756473,
   author       = {Duque Romero, Daniel Adolfo and {Space Journey Studio}},
-  title        = {Mexico City (CDMX) Sensory Impact & Acoustic Heritage Dataset (SIS v1.1)},
+  title        = {Mexico City (CDMX) Sensory Impact & Acoustic Heritage Dataset (SIS v2.0)},
   year         = {2026},
   month        = dec,
   publisher    = {Zenodo},
@@ -221,9 +221,50 @@ python cities/04_cdmx/validate_cdmx_dataset.py
 ```bibtex
 @misc{spacejourney_cdmx_hf_2026,
   author       = {Duque Romero, Daniel Adolfo},
-  title        = {Mexico City (CDMX) Sensory Impact & Acoustic Heritage Dataset (SIS v1.1)},
+  title        = {Mexico City (CDMX) Sensory Impact & Acoustic Heritage Dataset (SIS v2.0)},
   year         = {2026},
   publisher    = {Hugging Face},
   howpublished = {\url{https://huggingface.co/datasets/spacejourney/cdmx-sensory-impact-dataset}}
 }
 ```
+
+---
+
+## 🌐 Open-Data Ecosystem, GitHub Canonical Source & Cross-Dataset Joins (SIS v2.0)
+
+This dataset is part of the **Space Journey Open Acoustic Telemetry & Contemplative AI Suite** (12 open assets curated under **CC-BY-4.0**).
+
+- **Official Hugging Face Collection (12 Assets):** [Open Acoustic Telemetry & Contemplative AI Standards](https://huggingface.co/collections/spacejourney/open-acoustic-telemetry-and-contemplative-ai-standards-6af1e2d1b0f697cba8c107c4)
+- **GitHub Canonical Monorepo (CI Validated):** [spacelabdevteam-hub/sensory-impact-score-datasets](https://github.com/spacelabdevteam-hub/sensory-impact-score-datasets)
+- **Live MCP Server Repository:** [spacelabdevteam-hub/space-journey-mcp-engine](https://github.com/spacelabdevteam-hub/space-journey-mcp-engine) (`https://space-journey-engine.spacelab-mcp.workers.dev/mcp`)
+- **Interactive 3D Portal:** [Sensory Earth 3D (Mexico)](https://spacejourney.app/earth/?country=MX)
+- **Interactive Spaces:** [Sensory Impact Explorer (77 Sanctuaries)](https://huggingface.co/spaces/spacejourney/sensory-impact-explorer) · [Sensory Earth Gradio 5 MCP](https://huggingface.co/spaces/spacejourney/sensory-earth-mcp)
+- **Companion Datasets:** [Global SIS Benchmark (94 Sanctuaries, 6 Cities)](https://huggingface.co/datasets/spacejourney/global-sensory-impact-benchmark) · [Sensory Earth Local Artists (218 Territories)](https://huggingface.co/datasets/spacejourney/sensory-earth-local-artists) · [Sensory Earth World Radios](https://huggingface.co/datasets/spacejourney/sensory-earth-radios) · [Public Contemplative Itineraries](https://huggingface.co/datasets/spacejourney/sensory-public-itineraries) · [Cultural Grounding Benchmark (380 Qs)](https://huggingface.co/datasets/spacejourney/cultural-grounding-benchmark)
+
+### ⚡ Cross-Dataset DuckDB SQL Join (Acoustic Sanctuaries × Cultural Soundscape)
+
+```sql
+-- Join Cdmx acoustic sanctuaries with local artists from Mexico (MX)
+SELECT s.haven_id, s.name, s.name_pt, s.sis_score, s.acoustic_noise_db, a.artist_name, a.genre_family, s.sensory_earth_url
+FROM 'hf://datasets/spacejourney/cdmx-sensory-impact-dataset/data/cdmx_sensory_impact_sis_v1.csv' AS s
+JOIN 'hf://datasets/spacejourney/sensory-earth-local-artists/data/local_artists.jsonl' AS a
+  ON s.country_iso = a.country_iso
+WHERE s.sis_score >= 88
+ORDER BY s.sis_score DESC
+LIMIT 15;
+```
+
+### 🤖 Connect Any AI Agent via MCP in 30 Seconds
+
+```json
+{
+  "mcpServers": {
+    "space-journey": {
+      "url": "https://space-journey-engine.spacelab-mcp.workers.dev/mcp"
+    }
+  }
+}
+```
+
+Example live tool call from this dataset's `mcp_tool_hint` column:
+`discover_secret_haven(city="mexico-city", area_or_landmark="Chapultepec")`

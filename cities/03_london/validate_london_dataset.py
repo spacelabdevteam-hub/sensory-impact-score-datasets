@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Space Journey — London Sensory Impact Score (SIS v1.1) Dataset Validator
+Space Journey — London Sensory Impact Score (SIS v2.0) Dataset Validator
 ========================================================================
 Zero-dependency scientific & schema integrity validator for the London SIS
 open benchmark dataset. Verifies:
@@ -54,6 +54,10 @@ REQUIRED_COLUMNS = [
     "canonical_url_es",
     "description",
     "golden_spot_tips",
+    "name_pt",
+    "country_iso",
+    "sensory_earth_url",
+    "mcp_tool_hint",
 ]
 
 FORBIDDEN_SUBSTRINGS = ["[&hellip;]", "&#8217;", "&amp;", "&quot;", "en Londres en Londres"]

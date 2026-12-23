@@ -28,7 +28,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/parc-des-buttes-chaumont-the-temple-over-the-abyss/",
     "canonical_url_es": "https://spacejourney.app/experiencia/buttes-chaumont-templo-sibila-abismo/",
     "description": "The Parc des Buttes-Chaumont is a lesson in urban resilience. What was once a landfill and the grim site of the Montfaucon gallows, was dynamited and sculpted in 1867 to become a vertical utopia. It is the epitome of Solarpunk: human engineering (iron bridges, cement rocks, artificial waterfalls) working in symbiosis with wild and overflowing nature. To inhabit this park is to peer into the abyss with the security of a classic temple, reminding us that even the darkest places in a city can be redeemed by greenery and artistic vision.",
-    "golden_spot_tips": "The Frame of the Sibyl. From inside the Temple of the Sibyl, use the Corinthian columns to frame the Sacré-Cœur Basilica on the horizon. The height and distance create an optical illusion where the basilica seems to float above the trees of the park. It is the highest point of the route and the perfect place to feel the breeze coming up from the lake."
+    "golden_spot_tips": "The Frame of the Sibyl. From inside the Temple of the Sibyl, use the Corinthian columns to frame the Sacré-Cœur Basilica on the horizon. The height and distance create an optical illusion where the basilica seems to float above the trees of the park. It is the highest point of the route and the perfect place to feel the breeze coming up from the lake.",
+    "name_pt": "Parque des Buttes-Chaumont | O templo sobre o abismo",
+    "country_iso": "FR",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=FR",
+    "mcp_tool_hint": "discover_secret_haven(city=\"paris\", area_or_landmark=\"District 19\")"
   },
   {
     "id": "L-02",
@@ -59,7 +63,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/promenade-plantee-the-elevated-garden-of-paris/",
     "canonical_url_es": "https://spacejourney.app/experiencia/promenade-plantee-el-jardin-elevado-de-paris/",
     "description": "The Promenade Plantée is a masterpiece of visionary urbanism and the absolute precursor of the solarpunk concept. Elevated 10 meters above ground level, this 4.7 kilometer greenway was built on a former 19th century railway viaduct. Opened in 1993, it represents the perfect transition between industrial Paris and modern ecological commitment. It is a biophilic corridor that allows you to float above the bustle of the Bastille while walking among climbing rose bushes, lavender and cherry trees, offering a unique aerial perspective of Haussmannian architecture.",
-    "golden_spot_tips": "The central axis on Avenue Ledru-Rollin. From this bridge, you will have the perfect alignment of the viaduct with the visual escape of the lower avenue. Pro Tip: Dawn light highlights the textures of the brick and casts long shadows, ideal for urban architecture photography with a 35mm or 50mm lens."
+    "golden_spot_tips": "The central axis on Avenue Ledru-Rollin. From this bridge, you will have the perfect alignment of the viaduct with the visual escape of the lower avenue. Pro Tip: Dawn light highlights the textures of the brick and casts long shadows, ideal for urban architecture photography with a 35mm or 50mm lens.",
+    "name_pt": "Promenade Plantée: O jardim elevado de Paris",
+    "country_iso": "FR",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=FR",
+    "mcp_tool_hint": "discover_secret_haven(city=\"paris\", area_or_landmark=\"Bastille\")"
   },
   {
     "id": "L-03",
@@ -90,7 +98,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/jardin-du-luxembourg-the-elegance-of-the-latin-quarter/",
     "canonical_url_es": "https://spacejourney.app/experiencia/jardin-du-luxembourg-la-elegancia-del-barrio-latino/",
     "description": "The Jardin du Luxembourg is the elegant heart of the Rive Gauche. Created in 1612 by Maria de Médicis, this 23-hectare oasis is the meeting point between the aristocracy of knowledge and student bohemia. Under the gaze of the Luxembourg Palace (seat of the Senate), the garden displays a perfect symmetry of flower beds that change with the seasons. It is a space of pure 'art de vivre', where time seems to stop between statues of queens and poets.",
-    "golden_spot_tips": "The lateral axis of the Medici Fountain at sunset. The alignment of the water with the light filtered by the banana trees creates bronze reflections. Pro Tip: Look for the angle where the statue of Polyphemus is clearly reflected. Use a wide aperture (f/2.8) to blur the ivy in the background."
+    "golden_spot_tips": "The lateral axis of the Medici Fountain at sunset. The alignment of the water with the light filtered by the banana trees creates bronze reflections. Pro Tip: Look for the angle where the statue of Polyphemus is clearly reflected. Use a wide aperture (f/2.8) to blur the ivy in the background.",
+    "name_pt": "Jardin du Luxembourg: a elegância do Quartier Latin",
+    "country_iso": "FR",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=FR",
+    "mcp_tool_hint": "discover_secret_haven(city=\"paris\", area_or_landmark=\"Saint-Germain-des-Prés\")"
   },
   {
     "id": "L-04",
@@ -121,7 +133,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/square-du-vert-galant-the-bow-of-the-ile-de-la-cite/",
     "canonical_url_es": "https://spacejourney.app/experiencia/square-du-vert-galant-la-proa-de-la-isla-de-la-cite/",
     "description": "The Square du Vert-Galant is an emerald triangle that floats over the Seine, marking the exact point where medieval Paris was born. Located at the western tip of the Ile de la Cité, this park is the most intimate viewpoint of the city. Named in honor of King Henri IV, it is a space where the river physically divides to embrace the historic center, offering the sensation of being on the bow of a large stone ship.",
-    "golden_spot_tips": "The extreme tip of the park, looking towards the Pont des Arts. Pro Tip: Arrive 30 minutes before sunset. The grazing light passes through the eyes of the bridges. Use an ND filter for long exposure photography to turn the Sena into a silver silk surface."
+    "golden_spot_tips": "The extreme tip of the park, looking towards the Pont des Arts. Pro Tip: Arrive 30 minutes before sunset. The grazing light passes through the eyes of the bridges. Use an ND filter for long exposure photography to turn the Sena into a silver silk surface.",
+    "name_pt": "Square du Vert-Galant: a proa da Ile de la Cité",
+    "country_iso": "FR",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=FR",
+    "mcp_tool_hint": "discover_secret_haven(city=\"paris\", area_or_landmark=\"Île de la Cité\")"
   },
   {
     "id": "L-05",
@@ -152,7 +168,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/canal-saint-martin-the-bohemian-artery-of-paris/",
     "canonical_url_es": "https://spacejourney.app/experiencia/canal-saint-martin-el-paris-bohemio-y-sus-esclusas/",
     "description": "The Canal Saint-Martin is the bohemian artery that runs through the northeast of Paris, a labyrinth of water and iron that narrates the city's industrial past. Inaugurated in 1825 by order of Napoleon, today it is the epicenter of alternative social life. Its 4.5 kilometers of tree-lined docks and operational locks set the pace for a perfect afternoon. It is a place defined by its green reflections, its rotating bridges and its 'bobo' (bourgeois-bohème) spirit.",
-    "golden_spot_tips": "The center of the Passerelle de la Grange-aux-Belles. You have the perfect cinematic view of the double lock. Pro Tip: Come during 'Blue Hour'. The lights of the streetlights reflect on the still water. If you wait for a ship to pass by, you'll capture a photo that combines the solidity of iron with the industrial movement of water."
+    "golden_spot_tips": "The center of the Passerelle de la Grange-aux-Belles. You have the perfect cinematic view of the double lock. Pro Tip: Come during 'Blue Hour'. The lights of the streetlights reflect on the still water. If you wait for a ship to pass by, you'll capture a photo that combines the solidity of iron with the industrial movement of water.",
+    "name_pt": "Canal Saint-Martin: a artéria boêmia de Paris",
+    "country_iso": "FR",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=FR",
+    "mcp_tool_hint": "discover_secret_haven(city=\"paris\", area_or_landmark=\"Canal Saint-Martin\")"
   },
   {
     "id": "S-01",
@@ -183,7 +203,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/arenes-de-lutece-the-echo-of-roman-gaul/",
     "canonical_url_es": "https://spacejourney.app/experiencia/arenes-de-lutece-el-eco-de-la-galia-romana/",
     "description": "The Arènes de Lutèce are the vibrant echo of ancient Roman Gaul in the 21st century. In 1883, this amphitheater was saved from demolition thanks to the intervention of Victor Hugo, who argued that Paris could not erase its genesis to make way for industrialization. Today, it is a Solarpunk time portal where the roar of gladiators has been replaced by the leisurely murmur of petanque players. A refuge where nature has claimed its place among the ancient stones, teaching us to preserve the soul of the city in the face of blind technological advance.",
-    "golden_spot_tips": "The Throne of Caesar Solarpunk. Go up to the middle area of the eastern stands (central sector). From here, you'll get an elevated perspective where Roman stone lines converge with the locals' pétanque game. The ideal angle is slightly angled, allowing the 19th century facades to act as a historical frame. If you wait for the light to fall at 45 degrees, the shadows in the alcoves will add a dramatic depth impossible to achieve at midday."
+    "golden_spot_tips": "The Throne of Caesar Solarpunk. Go up to the middle area of the eastern stands (central sector). From here, you'll get an elevated perspective where Roman stone lines converge with the locals' pétanque game. The ideal angle is slightly angled, allowing the 19th century facades to act as a historical frame. If you wait for the light to fall at 45 degrees, the shadows in the alcoves will add a dramatic depth impossible to achieve at midday.",
+    "name_pt": "Arènes de Lutèce: O eco da Gália Romana",
+    "country_iso": "FR",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=FR",
+    "mcp_tool_hint": "discover_secret_haven(city=\"paris\", area_or_landmark=\"Latin Quarter\")"
   },
   {
     "id": "S-02",
@@ -214,7 +238,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/victor-hugos-maison-the-soul-of-the-place-des-vosges/",
     "canonical_url_es": "https://spacejourney.app/experiencia/maison-victor-hugo-paris-place-des-vosges/",
     "description": "The Maison de Victor Hugo is not a conventional museum; It is a three-dimensional manifesto of romantic genius. In this apartment on the Place des Vosges, Hugo not only wrote his masterpieces, but also acted as an architect of the imaginary, designing furniture, tapestries and entire rooms that challenged the neoclassical order of his time. It is a sanctuary avant la lettre, where the extreme personalization of space and craftsmanship merge to create an environment of deep introspection. To enter here is to understand that Hugo's fight for social justice was born from an environment of gothic beauty and orientalist fantasy.",
-    "golden_spot_tips": "In the large main hall, look for the bust of Victor Hugo sculpted by Rodin. The ultimate angle is achieved by positioning yourself next to the central window that overlooks the Place des Vosges. From here, you can capture the perfect symmetry of the square through the antique glass from the 19th century, creating a frame where Hugo's face seems to observe his favorite urban creation. Morning light is ideal to avoid annoying reflections on the glass."
+    "golden_spot_tips": "In the large main hall, look for the bust of Victor Hugo sculpted by Rodin. The ultimate angle is achieved by positioning yourself next to the central window that overlooks the Place des Vosges. From here, you can capture the perfect symmetry of the square through the antique glass from the 19th century, creating a frame where Hugo's face seems to observe his favorite urban creation. Morning light is ideal to avoid annoying reflections on the glass.",
+    "name_pt": "Maison de Victor Hugo: A alma da Place des Vosges",
+    "country_iso": "FR",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=FR",
+    "mcp_tool_hint": "discover_secret_haven(city=\"paris\", area_or_landmark=\"Le Marais\")"
   },
   {
     "id": "S-03",
@@ -245,7 +273,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/musee-de-la-vie-romantique-the-garden-of-ideas/",
     "canonical_url_es": "https://spacejourney.app/experiencia/musee-de-la-vie-romantique-el-jardin-escondido-de-pigalle/",
     "description": "The Musée de la Vie Romantique is a space-time anomaly in the vibrant Pigalle neighborhood. Located in the former house of the painter Ary Scheffer, this place was the epicenter of the French romantic movement, where the aristocracy of the spirit met to debate art and freedom. It is the epitome of the Solarpunk concept of the \"Garden of Ideas\": a human structure harmonized with lush nature that acts as a protective shield against urban chaos. Walking along its entrance path is to feel how the pressure of the modern city dissolves to give way to an atmosphere of introspection and delicacy.",
-    "golden_spot_tips": "The Wisteria Channel. Look for the table closest to the glass greenhouse under the century-old tree. From this point, you have a diagonal perspective that captures the green facade of the pavilion and the contrast of the flowers with the Paris sky. It is the place with the lowest decibel level in District 9. The 4:00 PM light creates a \"halo\" effect between the leaves that is pure visual magic for any content creator."
+    "golden_spot_tips": "The Wisteria Channel. Look for the table closest to the glass greenhouse under the century-old tree. From this point, you have a diagonal perspective that captures the green facade of the pavilion and the contrast of the flowers with the Paris sky. It is the place with the lowest decibel level in District 9. The 4:00 PM light creates a \"halo\" effect between the leaves that is pure visual magic for any content creator.",
+    "name_pt": "Musée de la Vie Romantique: O jardim das ideias",
+    "country_iso": "FR",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=FR",
+    "mcp_tool_hint": "discover_secret_haven(city=\"paris\", area_or_landmark=\"Pigalle\")"
   },
   {
     "id": "S-04",
@@ -276,7 +308,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/passage-des-panoramas-the-glass-and-seal-labyrinth/",
     "canonical_url_es": "https://spacejourney.app/experiencia/passage-des-panoramas-el-laberinto-de-cristal-y-sellos/",
     "description": "The Passage des Panoramas is an ode to permanence. In a Paris that transforms at the stroke of a pixel, this glass labyrinth from 1799 remains the definitive bastion of analogue. It is a Solarpunk ecosystem where the technology of the past (gas lighting, which was pioneered in 1817) coexists with the human passion for the smallest detail: the seal, the coin, the engraving. To inhabit it is to understand that true innovation is not always moving forward, but knowing how to preserve light and shelter in the midst of the urban noise of the Grand Boulevards.",
-    "golden_spot_tips": "The Stern Axis. Position yourself right in front of the entrance to the old Stern printing press. It captures the perspective towards the north, seeking that the glass structure of the roof guides the eye towards Boulevard Montmartre. The mix of the dark wood of the tents and the brightness of the ceiling creates a spectacular dynamic range. If you go on a rainy day, the sound of drops hitting the glass on the Stern adds an auditory layer that few travelers manage to document."
+    "golden_spot_tips": "The Stern Axis. Position yourself right in front of the entrance to the old Stern printing press. It captures the perspective towards the north, seeking that the glass structure of the roof guides the eye towards Boulevard Montmartre. The mix of the dark wood of the tents and the brightness of the ceiling creates a spectacular dynamic range. If you go on a rainy day, the sound of drops hitting the glass on the Stern adds an auditory layer that few travelers manage to document.",
+    "name_pt": "Passage des Panoramas: O labirinto de vidro e selo",
+    "country_iso": "FR",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=FR",
+    "mcp_tool_hint": "discover_secret_haven(city=\"paris\", area_or_landmark=\"Grands Boulevards\")"
   },
   {
     "id": "S-05",
@@ -307,7 +343,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/eiffel-tower-the-trocadero-viewpoint/",
     "canonical_url_es": "https://spacejourney.app/experiencia/torre-eiffel-el-mirador-del-trocadero/",
     "description": "The Trocadéro is not a place to look, it is a place to contemplate scale. Located on Chaillot Hill, the Palais de Chaillot was designed in 1937 with two curved wings that act as open arms, embracing and framing the void where the Iron Lady stands. It is a space loaded with symbolism: the Universal Declaration of Human Rights was signed here in 1948. For the Solarpunk traveler, the Trocadéro represents the triumph of architecture that does not compete with the monument, but rather celebrates it, creating an eternal dialogue between limestone and steel.",
-    "golden_spot_tips": "The Warsaw Reflection. Stand on the edge of Warsaw's main fountain when the water cannons are inactive. If you crouch low enough, the water will act as a perfect black mirror, duplicating the silhouette of the Eiffel Tower. It is the most coveted technical shot and can only be achieved with patience and the low light of dawn."
+    "golden_spot_tips": "The Warsaw Reflection. Stand on the edge of Warsaw's main fountain when the water cannons are inactive. If you crouch low enough, the water will act as a perfect black mirror, duplicating the silhouette of the Eiffel Tower. It is the most coveted technical shot and can only be achieved with patience and the low light of dawn.",
+    "name_pt": "Torre Eiffel: o mirante do Trocadéro",
+    "country_iso": "FR",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=FR",
+    "mcp_tool_hint": "discover_secret_haven(city=\"paris\", area_or_landmark=\"Trocadéro\")"
   },
   {
     "id": "P-01",
@@ -338,7 +378,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/paris-catacombs-the-empire-of-death/",
     "canonical_url_es": "https://spacejourney.app/experiencia/catacumbas-paris-imperio-muerte-vip/",
     "description": "The Paris Catacombs represent the deepest stratum of the urban psyche. They are not just tunnels, they are the foundation of the modern city. In the 18th century, Paris had to exhume its cemeteries to save itself from the pestilence, moving the bones to these old limestone quarries. For the Space Journey traveler, this is a rite of passage: a descent into absolute silence where the temperature remains constant at 14°C and the scale of time becomes tangible. It is the maximum expression of resilience: the transformation of a health crisis into the most iconic funerary monument of humanity.",
-    "golden_spot_tips": "The Altar of Shadows. Look for the sector of the crypts with 18th century engravings near the 'Samaritan Fountain'. Turn off your light for 10 seconds to experience absolute mineral silence and then illuminate the bone walls from the side to capture the texture and relief that the overhead light hides."
+    "golden_spot_tips": "The Altar of Shadows. Look for the sector of the crypts with 18th century engravings near the 'Samaritan Fountain'. Turn off your light for 10 seconds to experience absolute mineral silence and then illuminate the bone walls from the side to capture the texture and relief that the overhead light hides.",
+    "name_pt": "Catacumbas de Paris: O Império da Morte",
+    "country_iso": "FR",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=FR",
+    "mcp_tool_hint": "discover_secret_haven(city=\"paris\", area_or_landmark=\"Montparnasse\")"
   },
   {
     "id": "P-02",
@@ -369,7 +413,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/opera-garnier-the-palace-of-music-and-gold-in-paris/",
     "canonical_url_es": "https://spacejourney.app/experiencia/opera-garnier-palacio-musica-oro/",
     "description": "The Palais Garnier is a temple dedicated to beauty and excess. It was designed by a young Charles Garnier to be the stage where the Paris bourgeoisie saw themselves. Here, the architecture is not just a refuge, but a choreography of colored marbles, gold and mirrors. For Space Journey, this experience represents the pinnacle of technical elegance: a place where acoustics and aesthetics converge to create an atmosphere that feels alive, as if the echoes of a thousand galas still vibrate in its red velvets.",
-    "golden_spot_tips": "Garnier's Reflection. Position yourself at the north end of the Grand Foyer in front of the main mirrors. Adjust your camera to capture the depth of the reflected room: the repetition of the golden ceilings creates a golden tunnel effect that is the visual signature of the Opéra."
+    "golden_spot_tips": "Garnier's Reflection. Position yourself at the north end of the Grand Foyer in front of the main mirrors. Adjust your camera to capture the depth of the reflected room: the repetition of the golden ceilings creates a golden tunnel effect that is the visual signature of the Opéra.",
+    "name_pt": "Ópera Garnier: O palácio da música e do ouro em Paris",
+    "country_iso": "FR",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=FR",
+    "mcp_tool_hint": "discover_secret_haven(city=\"paris\", area_or_landmark=\"Opera\")"
   },
   {
     "id": "P-03",
@@ -400,7 +448,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/musee-dorsay-impressionism-in-the-old-station/",
     "canonical_url_es": "https://spacejourney.app/experiencia/musee-dorsay-impresionismo-antigua-estacion/",
     "description": "The Musée d'Orsay is the living testimony of the Solarpunk transformation: the reconversion of a mass transportation infrastructure into a refuge for the spirit. What was a railway terminal built for the Universal Exhibition of 1900 is today a space where natural light is the protagonist, reminding us that technology and art are not opposites, but allies. For Space Journey, this route represents the perfect harmony between industrial iron and impressionistic color vibration.",
-    "golden_spot_tips": "The Eye of Time. On the fifth floor, stand exactly behind the clock on the right (facing the Seine). Focus your lens through the glass to capture the silhouette of the Sacré-Cœur framed by the clock's Roman numerals. It is the image that summarizes the spirit of the museum."
+    "golden_spot_tips": "The Eye of Time. On the fifth floor, stand exactly behind the clock on the right (facing the Seine). Focus your lens through the glass to capture the silhouette of the Sacré-Cœur framed by the clock's Roman numerals. It is the image that summarizes the spirit of the museum.",
+    "name_pt": "Musée d'Orsay: Impressionismo na antiga estação",
+    "country_iso": "FR",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=FR",
+    "mcp_tool_hint": "discover_secret_haven(city=\"paris\", area_or_landmark=\"Saint-Germain-des-Prés\")"
   },
   {
     "id": "P-04",
@@ -431,7 +483,11 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/dinner-on-the-seine-the-glass-and-lights-cruise-in-paris/",
     "canonical_url_es": "https://spacejourney.app/experiencia/cena-sena-crucero-cristal-luces/",
     "description": "The Seine is the circulatory system of Paris. During this premium dinner, the Space Journey traveler experiences the city from its lowest, most fluid level. Sailing under the 37 illuminated bridges is to understand that Paris was built to be seen from the water. The transparency of the glass boat symbolizes our Solarpunk vision: the total integration of the observer with the environment, where the barrier between interior luxury and exterior majesty dissolves in a reflection on the river.",
-    "golden_spot_tips": "The Twinkle of the Water. Make sure you're looking out the back window when the boat passes the Eiffel Tower right at the start of rush hour. The tower's twinkle will be duplicated in the waves of the Seine, creating a \"liquid diamonds\" effect that can only be captured from the river."
+    "golden_spot_tips": "The Twinkle of the Water. Make sure you're looking out the back window when the boat passes the Eiffel Tower right at the start of rush hour. The tower's twinkle will be duplicated in the waves of the Seine, creating a \"liquid diamonds\" effect that can only be captured from the river.",
+    "name_pt": "Jantar no Sena: O cruzeiro de vidro e luzes em Paris",
+    "country_iso": "FR",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=FR",
+    "mcp_tool_hint": "discover_secret_haven(city=\"paris\", area_or_landmark=\"Seine River\")"
   },
   {
     "id": "P-05",
@@ -462,6 +518,10 @@
     "canonical_url": "https://spacejourney.app/en/experiencia/sainte-chapelle-the-medieval-reliquary-of-light/",
     "canonical_url_es": "https://spacejourney.app/experiencia/sainte-chapelle-relicario-luz-medieval/",
     "description": "The Sainte-Chapelle is the dream come true of the radiant Gothic. Saint Louis built it to be the reliquary of the Crown of Thorns, but ended up creating a space where light is the true relic. For Space Journey, this place represents the ultimate technical precision of the past: how to make glass walls support a stone roof. It is a chromatic immersion that alters the perception of space and time, reminding us that beauty is a tool for spiritual elevation.",
-    "golden_spot_tips": "The Crystal Heart. Be in the exact center of the upper chapel at 11:00 AM. Look towards the large rose window on the western façade. If the sun is direct, the stained glass patterns will be projected onto the stone floor, allowing you to \"walk on the light.\" It is the moment of maximum chromatic intensity."
+    "golden_spot_tips": "The Crystal Heart. Be in the exact center of the upper chapel at 11:00 AM. Look towards the large rose window on the western façade. If the sun is direct, the stained glass patterns will be projected onto the stone floor, allowing you to \"walk on the light.\" It is the moment of maximum chromatic intensity.",
+    "name_pt": "Sainte-Chapelle: O relicário medieval da luz",
+    "country_iso": "FR",
+    "sensory_earth_url": "https://spacejourney.app/earth/?country=FR",
+    "mcp_tool_hint": "discover_secret_haven(city=\"paris\", area_or_landmark=\"Île de la Cité\")"
   }
 ]

@@ -41,7 +41,7 @@ tags:
 - urban-planning
 ---
 
-# 🌿 London Sensory Impact & Acoustic Heritage Dataset (SIS v1.1)
+# 🌿 London Sensory Impact & Acoustic Heritage Dataset (SIS v2.0)
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/spacelabdevteam-hub/sensory-impact-score-datasets/blob/main/cities/03_london/explore_london_sensory_impact.ipynb)
 [![Hugging Face Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-london--sensory--impact--dataset-FFD21E)](https://huggingface.co/datasets/spacejourney/london-sensory-impact-dataset)
@@ -63,7 +63,7 @@ tags:
 
 ## 📌 Dataset Summary
 
-The **London Sensory Impact Dataset (SIS v1.1)** is an independent, open-access urban benchmark recording quantitative acoustic, luminous, crowd-density, and satellite elevation telemetry across **15 verified contemplative sanctuaries, botanical ruins, canal corridors, and historic monuments** in London, United Kingdom.
+The **London Sensory Impact Dataset (SIS v2.0)** is an independent, open-access urban benchmark recording quantitative acoustic, luminous, crowd-density, and satellite elevation telemetry across **15 verified contemplative sanctuaries, botanical ruins, canal corridors, and historic monuments** in London, United Kingdom.
 
 Aligned with the **Rome (`01_rome`)**, **Paris (`02_paris`)**, **Mexico City (`04_cdmx`)**, and **New York City (`05_new_york`)** open benchmarks, this catalog maps London's acoustic and topographic contrasts across the Thames basin — from the `25 dB` dawn stillness of **Primrose Hill** (`55.0 m` elevation, SIS `97/100`) and the `30 dB` waterfall resonance of **Kyoto Garden** in Holland Park, to Solarpunk architectural refuges inside the financial core such as **St Dunstan in the East** (`45 dB`) and the **Barbican Conservatory** (`40 dB`, SIS `97/100`).
 
@@ -212,7 +212,7 @@ If you use the London SIS dataset or methodology in academic research, open urba
 ```bibtex
 @dataset{duque_romero_2026_zenodo_22756473,
   author       = {Duque Romero, Daniel Adolfo and {Space Journey Studio}},
-  title        = {London Sensory Impact & Acoustic Heritage Dataset (SIS v1.1)},
+  title        = {London Sensory Impact & Acoustic Heritage Dataset (SIS v2.0)},
   year         = {2026},
   month        = nov,
   publisher    = {Zenodo},
@@ -227,9 +227,50 @@ Or cite the Hugging Face Hub repository:
 ```bibtex
 @misc{spacejourney_london_hf_2026,
   author       = {Duque Romero, Daniel Adolfo},
-  title        = {London Sensory Impact & Acoustic Heritage Dataset (SIS v1.1)},
+  title        = {London Sensory Impact & Acoustic Heritage Dataset (SIS v2.0)},
   year         = {2026},
   publisher    = {Hugging Face},
   howpublished = {\url{https://huggingface.co/datasets/spacejourney/london-sensory-impact-dataset}}
 }
 ```
+
+---
+
+## 🌐 Open-Data Ecosystem, GitHub Canonical Source & Cross-Dataset Joins (SIS v2.0)
+
+This dataset is part of the **Space Journey Open Acoustic Telemetry & Contemplative AI Suite** (12 open assets curated under **CC-BY-4.0**).
+
+- **Official Hugging Face Collection (12 Assets):** [Open Acoustic Telemetry & Contemplative AI Standards](https://huggingface.co/collections/spacejourney/open-acoustic-telemetry-and-contemplative-ai-standards-6af1e2d1b0f697cba8c107c4)
+- **GitHub Canonical Monorepo (CI Validated):** [spacelabdevteam-hub/sensory-impact-score-datasets](https://github.com/spacelabdevteam-hub/sensory-impact-score-datasets)
+- **Live MCP Server Repository:** [spacelabdevteam-hub/space-journey-mcp-engine](https://github.com/spacelabdevteam-hub/space-journey-mcp-engine) (`https://space-journey-engine.spacelab-mcp.workers.dev/mcp`)
+- **Interactive 3D Portal:** [Sensory Earth 3D (United Kingdom)](https://spacejourney.app/earth/?country=GB)
+- **Interactive Spaces:** [Sensory Impact Explorer (77 Sanctuaries)](https://huggingface.co/spaces/spacejourney/sensory-impact-explorer) · [Sensory Earth Gradio 5 MCP](https://huggingface.co/spaces/spacejourney/sensory-earth-mcp)
+- **Companion Datasets:** [Global SIS Benchmark (94 Sanctuaries, 6 Cities)](https://huggingface.co/datasets/spacejourney/global-sensory-impact-benchmark) · [Sensory Earth Local Artists (218 Territories)](https://huggingface.co/datasets/spacejourney/sensory-earth-local-artists) · [Sensory Earth World Radios](https://huggingface.co/datasets/spacejourney/sensory-earth-radios) · [Public Contemplative Itineraries](https://huggingface.co/datasets/spacejourney/sensory-public-itineraries) · [Cultural Grounding Benchmark (380 Qs)](https://huggingface.co/datasets/spacejourney/cultural-grounding-benchmark)
+
+### ⚡ Cross-Dataset DuckDB SQL Join (Acoustic Sanctuaries × Cultural Soundscape)
+
+```sql
+-- Join London acoustic sanctuaries with local artists from United Kingdom (GB)
+SELECT s.haven_id, s.name, s.name_pt, s.sis_score, s.acoustic_noise_db, a.artist_name, a.genre_family, s.sensory_earth_url
+FROM 'hf://datasets/spacejourney/london-sensory-impact-dataset/data/london_sensory_impact_sis_v1.csv' AS s
+JOIN 'hf://datasets/spacejourney/sensory-earth-local-artists/data/local_artists.jsonl' AS a
+  ON s.country_iso = a.country_iso
+WHERE s.sis_score >= 88
+ORDER BY s.sis_score DESC
+LIMIT 15;
+```
+
+### 🤖 Connect Any AI Agent via MCP in 30 Seconds
+
+```json
+{
+  "mcpServers": {
+    "space-journey": {
+      "url": "https://space-journey-engine.spacelab-mcp.workers.dev/mcp"
+    }
+  }
+}
+```
+
+Example live tool call from this dataset's `mcp_tool_hint` column:
+`discover_secret_haven(city="london", area_or_landmark="Bloomsbury")`

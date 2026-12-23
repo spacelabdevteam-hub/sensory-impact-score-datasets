@@ -41,7 +41,7 @@ tags:
 - urban-planning
 ---
 
-# 🌿 Rome Sensory Impact & Acoustic Heritage Dataset (SIS v1.1)
+# 🌿 Rome Sensory Impact & Acoustic Heritage Dataset (SIS v2.0)
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/spacelabdevteam-hub/sensory-impact-score-datasets/blob/main/cities/01_rome/explore_rome_sensory_impact.ipynb)
 [![Hugging Face Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-rome--sensory--impact--dataset-FFD21E)](https://huggingface.co/datasets/spacejourney/rome-sensory-impact-dataset)
@@ -63,7 +63,7 @@ tags:
 
 ## 📌 Dataset Summary
 
-The **Rome Sensory Impact Dataset (SIS v1.1)** is an independent, open-access urban benchmark recording quantitative acoustic, luminous, crowd-density, and satellite elevation telemetry across **15 verified contemplative sanctuaries, cultural landmarks, and urban nature refuges** in Rome, Italy.
+The **Rome Sensory Impact Dataset (SIS v2.0)** is an independent, open-access urban benchmark recording quantitative acoustic, luminous, crowd-density, and satellite elevation telemetry across **15 verified contemplative sanctuaries, cultural landmarks, and urban nature refuges** in Rome, Italy.
 
 Aligned with the **Paris (`02_paris`)**, **London (`03_london`)**, **Mexico City (`04_cdmx`)**, and **New York City (`05_new_york`)** open benchmarks, this catalog maps Rome's acoustic and topographic sanctuaries across the Seven Hills and Tiber basin — from the `35 dB` dawn stillness of the **Orange Garden (Giardino degli Aranci)** and **Via Appia Antica** (SIS `97/100`) to elevated panoramic hills like **Il Gianicolo** (`77.0 m` elevation, SIS `96/100`) and quiet Roman aqueduct meadows at **Parco degli Acquedotti** (`40 dB`, SIS `97/100`).
 
@@ -208,7 +208,7 @@ python cities/01_rome/validate_rome_dataset.py
 ```bibtex
 @dataset{duque_romero_2026_zenodo_22756473,
   author       = {Duque Romero, Daniel Adolfo and {Space Journey Studio}},
-  title        = {Rome Sensory Impact & Acoustic Heritage Dataset (SIS v1.1)},
+  title        = {Rome Sensory Impact & Acoustic Heritage Dataset (SIS v2.0)},
   year         = {2026},
   month        = dec,
   publisher    = {Zenodo},
@@ -221,9 +221,50 @@ python cities/01_rome/validate_rome_dataset.py
 ```bibtex
 @misc{spacejourney_rome_hf_2026,
   author       = {Duque Romero, Daniel Adolfo},
-  title        = {Rome Sensory Impact & Acoustic Heritage Dataset (SIS v1.1)},
+  title        = {Rome Sensory Impact & Acoustic Heritage Dataset (SIS v2.0)},
   year         = {2026},
   publisher    = {Hugging Face},
   howpublished = {\url{https://huggingface.co/datasets/spacejourney/rome-sensory-impact-dataset}}
 }
 ```
+
+---
+
+## 🌐 Open-Data Ecosystem, GitHub Canonical Source & Cross-Dataset Joins (SIS v2.0)
+
+This dataset is part of the **Space Journey Open Acoustic Telemetry & Contemplative AI Suite** (12 open assets curated under **CC-BY-4.0**).
+
+- **Official Hugging Face Collection (12 Assets):** [Open Acoustic Telemetry & Contemplative AI Standards](https://huggingface.co/collections/spacejourney/open-acoustic-telemetry-and-contemplative-ai-standards-6af1e2d1b0f697cba8c107c4)
+- **GitHub Canonical Monorepo (CI Validated):** [spacelabdevteam-hub/sensory-impact-score-datasets](https://github.com/spacelabdevteam-hub/sensory-impact-score-datasets)
+- **Live MCP Server Repository:** [spacelabdevteam-hub/space-journey-mcp-engine](https://github.com/spacelabdevteam-hub/space-journey-mcp-engine) (`https://space-journey-engine.spacelab-mcp.workers.dev/mcp`)
+- **Interactive 3D Portal:** [Sensory Earth 3D (Italy)](https://spacejourney.app/earth/?country=IT)
+- **Interactive Spaces:** [Sensory Impact Explorer (77 Sanctuaries)](https://huggingface.co/spaces/spacejourney/sensory-impact-explorer) · [Sensory Earth Gradio 5 MCP](https://huggingface.co/spaces/spacejourney/sensory-earth-mcp)
+- **Companion Datasets:** [Global SIS Benchmark (94 Sanctuaries, 6 Cities)](https://huggingface.co/datasets/spacejourney/global-sensory-impact-benchmark) · [Sensory Earth Local Artists (218 Territories)](https://huggingface.co/datasets/spacejourney/sensory-earth-local-artists) · [Sensory Earth World Radios](https://huggingface.co/datasets/spacejourney/sensory-earth-radios) · [Public Contemplative Itineraries](https://huggingface.co/datasets/spacejourney/sensory-public-itineraries) · [Cultural Grounding Benchmark (380 Qs)](https://huggingface.co/datasets/spacejourney/cultural-grounding-benchmark)
+
+### ⚡ Cross-Dataset DuckDB SQL Join (Acoustic Sanctuaries × Cultural Soundscape)
+
+```sql
+-- Join Rome acoustic sanctuaries with local artists from Italy (IT)
+SELECT s.haven_id, s.name, s.name_pt, s.sis_score, s.acoustic_noise_db, a.artist_name, a.genre_family, s.sensory_earth_url
+FROM 'hf://datasets/spacejourney/rome-sensory-impact-dataset/data/rome_sensory_impact_sis_v1.csv' AS s
+JOIN 'hf://datasets/spacejourney/sensory-earth-local-artists/data/local_artists.jsonl' AS a
+  ON s.country_iso = a.country_iso
+WHERE s.sis_score >= 88
+ORDER BY s.sis_score DESC
+LIMIT 15;
+```
+
+### 🤖 Connect Any AI Agent via MCP in 30 Seconds
+
+```json
+{
+  "mcpServers": {
+    "space-journey": {
+      "url": "https://space-journey-engine.spacelab-mcp.workers.dev/mcp"
+    }
+  }
+}
+```
+
+Example live tool call from this dataset's `mcp_tool_hint` column:
+`discover_secret_haven(city="rome", area_or_landmark="Trastevere")`
