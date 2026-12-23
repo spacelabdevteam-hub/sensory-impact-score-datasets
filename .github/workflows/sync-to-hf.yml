@@ -1,19 +1,38 @@
-name: Sync Dataset to Hugging Face Hub (Manual Reference)
-
-# NOTE: Disabled automatic push-on-main force-sync.
-# This repository is now a multi-city monorepo (Rome, Paris, London, CDMX, New York, Global).
-# Individual Hugging Face dataset repositories under https://huggingface.co/spacejourney
-# are published per city folder via huggingface_hub (HfApi.upload_folder) to prevent
-# cross-city overwrites. Automated data integrity is enforced by `.github/workflows/validate.yml`.
+name: Sync SIS v2.0 City & Global Datasets to Hugging Face Hub
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '17 15 1 * *'
+
+permissions:
+  contents: write
 
 jobs:
-  sync-notice:
+  upgrade-validate-and-sync:
+    name: Upgrade, Validate & Sync 5 City Datasets + Global Benchmark
     runs-on: ubuntu-latest
     steps:
-      - name: Multi-city sync policy
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run idempotent SIS v2.0 / Global v3.1 upgrader & all 6 validators
+        run: python scripts/upgrade_sis_v2.py
+      - name: Commit upgraded datasets back to main if changed
         run: |
-          echo "Multi-city monorepo active. Use per-city HfApi.upload_folder publishing."
-          echo "All 5 city datasets are validated automatically by validate.yml."
+          git config user.name "Space Journey Bot"
+          git config user.email "spacelab.devteam@gmail.com"
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "feat(sis-v2): upgrade 5 cities to 33-col trilingual schema & unify 94-row Global Benchmark v3.1"
+            git push origin main
+          else
+            echo "No repository changes to commit."
+          fi
+      - name: Install huggingface_hub
+        run: python -m pip install --quiet huggingface_hub
+      - name: Sync all 6 datasets to Hugging Face Hub (if HF_TOKEN is configured)
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN || secrets.HUGGINGFACE_TOKEN || secrets.HUGGING_FACE_HUB_TOKEN }}
+        run: python scripts/sync_sis_to_hf.py
