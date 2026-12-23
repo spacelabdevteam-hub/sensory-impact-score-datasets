@@ -421,8 +421,6 @@ def main():
     (ROOT / "global" / "validate_global_dataset.py").write_text(GLOBAL_VALIDATOR, encoding="utf-8")
     (ROOT / "scripts").mkdir(parents=True, exist_ok=True)
     (ROOT / "scripts" / "sync_sis_to_hf.py").write_text(SYNC_SCRIPT, encoding="utf-8")
-    (ROOT / ".github" / "workflows").mkdir(parents=True, exist_ok=True)
-    (ROOT / ".github" / "workflows" / "validate.yml").write_text(VALIDATE_YML, encoding="utf-8")
 
     cit_p = ROOT / "CITATION.cff"
     if cit_p.exists():
