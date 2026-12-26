@@ -68,9 +68,9 @@ Where:
 
 ---
 
-## 🆕 Release `v2.0.0` & Open-Data Ecosystem (13 Linked Assets)
+## 🆕 Release `v2.0.0` & Open-Data Ecosystem (14 Linked Assets)
 
 - **Latest Release:** [v2.0.0 — 33-Column Trilingual SIS Schema + Unified 94-Sanctuary Global Benchmark](https://github.com/spacelabdevteam-hub/sensory-impact-score-datasets/releases/tag/v2.0.0)
-- **Official Hugging Face Collection (13 Assets):** [Open Acoustic Telemetry & Contemplative AI Standards](https://huggingface.co/collections/spacejourney/open-acoustic-telemetry-and-contemplative-ai-standards-6af1e2d1b0f697cba8c107c4)
+- **Official Hugging Face Collection (14 Assets):** [Open Acoustic Telemetry & Contemplative AI Standards](https://huggingface.co/collections/spacejourney/open-acoustic-telemetry-and-contemplative-ai-standards-6af1e2d1b0f697cba8c107c4)
 - **Interactive Spaces:** [Sensory Impact Explorer (77 Sanctuaries)](https://huggingface.co/spaces/spacejourney/sensory-impact-explorer) · [Sensory Earth Gradio 5 MCP](https://huggingface.co/spaces/spacejourney/sensory-earth-mcp)
 - **Companion Benchmarks & Cultural Datasets:** [Cultural Grounding Benchmark (380 Qs, 11 LLMs)](https://github.com/spacelabdevteam-hub/cultural-grounding-benchmark) · [Sensory Earth Local Artists (218 Territories)](https://huggingface.co/datasets/spacejourney/sensory-earth-local-artists) · [Sensory Earth World Radios](https://huggingface.co/datasets/spacejourney/sensory-earth-radios)
